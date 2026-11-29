@@ -1,122 +1,122 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28 12:28",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29 11:27",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "May this new day bring clear thoughts and warm surprises.",
-    "language": "English",
-    "words": 10
+    "text": "Bonjour ! Que chaque petit pas vous rapproche de vos rêves.",
+    "language": "Français",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "“创新是深圳的活力所在”",
+        "title": "海南打造新时代对外开放重要门户（活力中国调研行）",
         "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UCwPeFruzY",
-        "published": "2026-11-28 10:38",
-        "summary": "“促进亚太共同繁荣，要激发创新增长动力”“创新是引领发展的第一动力”“以创新聚增长之势”……深圳APEC会议期间，习近平总书记始终关注创新。 “创新是深圳的活力所在。”从出口加工到自主研发，从“世界工厂”到创新之城，今天的深圳，每年国际专利",
+        "link": "https://china.huanqiu.com/article/4UDlEU0QGd2",
+        "published": "2026-11-29 10:20",
+        "summary": "以制度型开放集聚高质量发展动能 海南打造新时代对外开放重要门户（活力中国调研行 ） 洋浦港，一艘艘满载进口原辅料和设备的货轮抵达，通关“一线口岸”。享受加工增值免关税政策的医药和医疗器械、食品、橡胶制品等，又经“二线口岸”销往内地。 202",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "国家网信办等十一部门联合公布《分布式数字身份互通互认应用规定》",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/11/27/ARTIzqr8He7EccKCLPpvu1n8261127.shtml",
-        "published": "2026-11-27 19:12",
-        "summary": "央视网消息 ：据“网信中国”微信公众号消息，近日，国家网信办、中央编办、工业和信息化部、公安部、交通运输部、中国人民银行、海关总署、税务总局、市场监管总局、国家外汇局、国家密码管理局联合公布《分布式数字身份互通互认应用规定》（以下简称《规定",
+        "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UDlCUHj9Pi",
+        "published": "2026-11-29 10:20",
+        "summary": "八大重点任务之六：坚持“双碳”引领，推动全面绿色转型 一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实） 江苏如东县海上风电场，一台台风机输出绿电；重庆两江新区铜锣山矿山公园，废弃矿坑改造为生态“绿肺”；辽宁本溪鞍钢集团本钢板材公",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "中国水协科技委2026年度年会暨技术交流会在深圳举行",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-28/10739163.shtml",
-        "published": "2026-11-28 11:44",
-        "summary": "中新网深圳11月28日电 (记者 王坚)为期两天的中国城镇供水排水协会科学技术委员会2026年度年会暨技术交流会27日在深圳落幕。来自全国水务行业的企业、高校、科研院所和技术单位的300余位委员和代表参会，围绕水务科技前沿与协同创新展开交流",
+        "title": "雪地龙舟划进“中国雪乡”",
+        "source": "央视网-新闻",
+        "link": "https://photo.cctv.com/2026/11/29/PHOA2tYQg26JjyIxydjoster261129.shtml",
+        "published": "2026-11-29 10:22",
+        "summary": "雪地龙舟划进“中国雪乡” 这是11月28日在“中国雪乡”景区拍摄的雪地龙舟表演现场（无人机照片）。 11月28日，来自广东佛山的龙舟队与哈尔滨工业大学龙舟队相聚在位于黑龙江省牡丹江市的“中国雪乡”景区，共同为游客献上雪地龙舟表演。 新华社发",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "大道通雪域 初心照征程——从三条“通途”读懂雪域高原巨变密码",
+        "title": "中央宣传部、司法部、全国普法办部署开展2026年全国“宪法宣传周”活动",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/11/28/ARTIqAH9rhwmSoiTrwjyrvyq261128.shtml",
-        "published": "2026-11-28 10:48",
-        "summary": "1951年3月27日，以阿沛·阿旺晋美为首席代表的西藏地方政府赴京和谈代表团从昌都启程北上，历时27天，依靠骡马、汽车、火车、飞机分段接力，跋涉3200公里抵达北京。同年5月23日，《中央人民政府和西藏地方政府关于和平解放西藏办法的协议》正",
+        "link": "https://news.cctv.com/2026/11/29/ARTIH6Djol56GUTUWUXb89iH261129.shtml",
+        "published": "2026-11-29 09:59",
+        "summary": "央视网消息： 据司法部网站消息，今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "从琼崖烽火到开放自贸港丨三个关键词勾勒新海南",
+        "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/11-28/10739145.shtml",
-        "published": "2026-11-28 10:24",
-        "summary": "11月20日活动启动以来，记者跟随“红星照耀中国·从琼崖烽火到开放自贸港”网络主题宣传活动采访团走进海南，从琼崖革命旧址、纪念场馆，到产业园区、重点企业，在烽火记忆与开放实践之间，触摸一座岛屿的精神脉动。",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
+        "published": "2026-11-29 11:20",
+        "summary": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-        "published": "2026-11-28 07:28",
-        "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees Open",
+        "title": "OpenAI accuses Apple of stealing trade secrets",
+        "source": "RT",
+        "link": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-11-29 03:02",
+        "summary": "OpenAI has countersued Apple over alleged trade secret theft and pressure on hardware suppliers Read Full Article at RT.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Why Trump’s new tariff threats may spur Southeast Asia to rethink US trade deals",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/week-asia/economics/article/3376040/why-trumps-new-tariff-threats-may-spur-southeast-asia-rethink-us-trade-deals",
-        "published": "2026-11-27 18:00",
-        "summary": "US President Donald Trump’s latest tariff threats have led analysts to question whether the trade deals Southeast Asian ",
+        "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+        "published": "2026-11-29 03:17",
+        "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "A Russian nuclear ghost in orbit or an American smokescreen?",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649436-russia-nuclear-satellite-ghost/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-11-28 02:06",
-        "summary": "Berlin kicks up a scare over Moscow’s phantom military satellite as Washington builds up its own space weaponry Read Ful",
+        "title": "Victorian election 2026 live results: Greens leader says election result is ‘a fundamental reshaping of politics’; Socialists hail funding win",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+        "published": "2026-11-29 11:17",
+        "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live result",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Netherlands ‘will not be dictated to’, trade chief says in fight against US Match Act",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/economy/global-economy/article/3376024/netherlands-will-not-be-dictated-trade-chief-says-fight-against-us-match-act",
-        "published": "2026-11-27 17:00",
-        "summary": "Days after the Dutch foreign minister sent similar messages during his visit to China, the country’s trade minister has ",
-        "ai": false
+        "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "published": "2026-11-29 02:37",
+        "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI c",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-        "published": "2026-11-28 07:09",
-        "summary": "Voters will decide on Saturday whether to scrap the country's 'nuclear-free homeland' policy.",
-        "ai": true
+        "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
+        "published": "2026-11-29 01:46",
+        "summary": "US federal regulators have seized and shut down United Fidelity Bank, saying the bank with branches in four states and t",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 14,
-      "min": 6,
-      "max": 15,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 13,
+      "min": 4,
+      "max": 16,
+      "condition": "晴",
+      "icon": "☀️"
     },
     {
       "city": "武汉",
-      "current": 17,
-      "min": 9,
-      "max": 18,
+      "current": 16,
+      "min": 10,
+      "max": 20,
       "condition": "晴",
       "icon": "☀️"
     },
@@ -125,22 +125,22 @@
       "current": 22,
       "min": 12,
       "max": 24,
-      "condition": "阴",
-      "icon": "☁️"
+      "condition": "晴",
+      "icon": "☀️"
     },
     {
       "city": "定西市安定区",
-      "current": 8,
-      "min": -4,
+      "current": 6,
+      "min": -3,
       "max": 10,
       "condition": "晴",
       "icon": "☀️"
     },
     {
       "city": "孝感市应城市",
-      "current": 18,
+      "current": 17,
       "min": 6,
-      "max": 18,
+      "max": 21,
       "condition": "晴",
       "icon": "☀️"
     }

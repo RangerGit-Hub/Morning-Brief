@@ -1,104 +1,104 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29 11:27",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30 11:55",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Que chaque petit pas vous rapproche de vos rêves.",
-    "language": "Français",
-    "words": 11
+    "text": "早安！愿努力都有回响，期待都有答案。",
+    "language": "中文",
+    "words": 18
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "海南打造新时代对外开放重要门户（活力中国调研行）",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UDlEU0QGd2",
-        "published": "2026-11-29 10:20",
-        "summary": "以制度型开放集聚高质量发展动能 海南打造新时代对外开放重要门户（活力中国调研行 ） 洋浦港，一艘艘满载进口原辅料和设备的货轮抵达，通关“一线口岸”。享受加工增值免关税政策的医药和医疗器械、食品、橡胶制品等，又经“二线口岸”销往内地。 202",
+        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739950.shtml",
+        "published": "2026-11-30 11:10",
+        "summary": "中新社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。(完)",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实）",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UDlCUHj9Pi",
-        "published": "2026-11-29 10:20",
-        "summary": "八大重点任务之六：坚持“双碳”引领，推动全面绿色转型 一场深刻变革背后的绿色动能（经济新方位·八大重点任务看落实） 江苏如东县海上风电场，一台台风机输出绿电；重庆两江新区铜锣山矿山公园，废弃矿坑改造为生态“绿肺”；辽宁本溪鞍钢集团本钢板材公",
+        "title": "第四届“嘉庚论坛”在上海举行",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+        "published": "2026-11-30 11:41",
+        "summary": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "雪地龙舟划进“中国雪乡”",
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
         "source": "央视网-新闻",
-        "link": "https://photo.cctv.com/2026/11/29/PHOA2tYQg26JjyIxydjoster261129.shtml",
-        "published": "2026-11-29 10:22",
-        "summary": "雪地龙舟划进“中国雪乡” 这是11月28日在“中国雪乡”景区拍摄的雪地龙舟表演现场（无人机照片）。 11月28日，来自广东佛山的龙舟队与哈尔滨工业大学龙舟队相聚在位于黑龙江省牡丹江市的“中国雪乡”景区，共同为游客献上雪地龙舟表演。 新华社发",
+        "link": "https://news.cctv.com/2026/11/30/ARTId295stAF8sjYxC3PYg4o261130.shtml",
+        "published": "2026-11-30 10:21",
+        "summary": "新华社北京11月30日电 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。 习近平指出，非物质文化遗产是文明绵延赓续的重要见证，是人类文化多样性和创造力的生动体现。中国认真履行《保护非物质文化遗产公约》，不断加强系统性",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "中央宣传部、司法部、全国普法办部署开展2026年全国“宪法宣传周”活动",
+        "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/11/29/ARTIH6Djol56GUTUWUXb89iH261129.shtml",
-        "published": "2026-11-29 09:59",
-        "summary": "央视网消息： 据司法部网站消息，今年12月4日是第十三个国家宪法日。日前，中央宣传部、司法部、全国普法办联合印发通知，以“推动习近平法治思想深入人心，大力弘扬宪法精神，助力建设更高水平的法治中国、平安中国”为主题，在全国组织开展2026年“",
+        "link": "https://news.cctv.com/2026/11/30/ARTIV8hpWzz8TEK1k1qwE6OC261130.shtml",
+        "published": "2026-11-30 10:09",
+        "summary": "央视网消息： 据教育部网站消息，为深入贯彻全国教育大会和全国基础教育工作会议精神，落实《教育强国建设规划纲要（2024—2035年）》《教育发展“十五五”规划》等部署要求，构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
-        "published": "2026-11-29 11:20",
-        "summary": "中新网海口11月29日电 (记者 王子谦)海南全岛封关运作即将满一年，有意“掘金”自贸港的市场主体关注开放机遇。中共海南省委深改办(自贸港工委办)副主任王奉利28日说，海南推动政策从制度文本走向产业场景、从单项优惠走向系统集成，让企业真正用",
+        "title": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-11-30/Ophthalmology-professor-Turning-AI-breakthroughs-into-accessible-care-1Su7USzo5bi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-11-30 10:26",
+        "summary": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "OpenAI accuses Apple of stealing trade secrets",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649454-openai-accuses-apple-stealing-secrets/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-11-29 03:02",
-        "summary": "OpenAI has countersued Apple over alleged trade secret theft and pressure on hardware suppliers Read Full Article at RT.",
+        "title": "Hong Kong must tackle data breaches if it wants to be an AI centre",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376099/hong-kong-must-tackle-data-breaches-if-it-wants-be-ai-centre",
+        "published": "2026-11-30 09:30",
+        "summary": "Hong Kong recently came in 11th out of 70 economies in the IMD World Digital and AI Ranking. We are ranked fourth in Asi",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+        "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
         "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-        "published": "2026-11-29 03:17",
-        "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+        "published": "2026-11-30 06:59",
+        "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Victorian election 2026 live results: Greens leader says election result is ‘a fundamental reshaping of politics’; Socialists hail funding win",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-        "published": "2026-11-29 11:17",
-        "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live result",
-        "ai": false
-      },
-      {
-        "rank": 4,
-        "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-        "published": "2026-11-29 02:37",
-        "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI c",
+        "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+        "published": "2026-11-29 21:00",
+        "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting th",
         "ai": true
       },
       {
+        "rank": 4,
+        "title": "Spanish general election 2026: live results",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+        "published": "2026-11-30 06:19",
+        "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sá",
+        "ai": false
+      },
+      {
         "rank": 5,
-        "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+        "title": "UK’s biggest-spending government department confirms it was hit by cyberattack",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
-        "published": "2026-11-29 01:46",
-        "summary": "US federal regulators have seized and shut down United Fidelity Bank, saying the bank with branches in four states and t",
+        "link": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
+        "published": "2026-11-30 04:51",
+        "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take",
         "ai": false
       }
     ]
@@ -106,41 +106,41 @@
   "weather": [
     {
       "city": "南京",
-      "current": 13,
-      "min": 4,
-      "max": 16,
+      "current": 18,
+      "min": 9,
+      "max": 21,
       "condition": "晴",
       "icon": "☀️"
     },
     {
       "city": "武汉",
-      "current": 16,
-      "min": 10,
-      "max": 20,
+      "current": 20,
+      "min": 12,
+      "max": 23,
       "condition": "晴",
       "icon": "☀️"
     },
     {
       "city": "南宁",
-      "current": 22,
-      "min": 12,
-      "max": 24,
-      "condition": "晴",
-      "icon": "☀️"
+      "current": 20,
+      "min": 15,
+      "max": 21,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     },
     {
       "city": "定西市安定区",
       "current": 6,
-      "min": -3,
-      "max": 10,
-      "condition": "晴",
-      "icon": "☀️"
+      "min": -4,
+      "max": 8,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "孝感市应城市",
-      "current": 17,
-      "min": 6,
-      "max": 21,
+      "current": 20,
+      "min": 12,
+      "max": 22,
       "condition": "晴",
       "icon": "☀️"
     }

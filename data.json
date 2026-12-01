@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01 19:27",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02 00:31",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Good morning! Breathe deeply, begin gently, and keep moving forward.",
-    "language": "English",
-    "words": 10
+    "text": "Un matin lumineux pour une journée simple et heureuse.",
+    "language": "Français",
+    "words": 9
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "东西问丨朝戈金：“中餐”申遗成功，一日三餐里藏着怎样的中国？",
+        "title": "《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北秦皇岛举办",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/dxw/2026/12-01/10740783.shtml",
-        "published": "2026-12-01 19:01",
-        "summary": "作者 朝戈金 中国社会科学院学部委员、内蒙古大学特聘教授",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741029.shtml",
+        "published": "2026-12-01 23:35",
+        "summary": "中新网秦皇岛12月1日电 (王夏菲)1日，《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北省秦皇岛市山海关中国长城博物馆举办。相关行业代表齐聚长城脚下，就秦皇岛服务长城国家文化公园建设、长城文化资源利用、如何讲好长城故事，",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "我国到2030年将发布实施300项以上铁路技术标准",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UFaQosp3Wn",
-        "published": "2026-12-01 15:09",
-        "summary": "新华社北京12月1日电（记者樊曦、王优玲）记者12月1日从国家铁路局了解到，国家铁路局、市场监管总局近日联合印发《铁路标准化发展“十五五”规划》，提出到2030年，发布实施300项以上铁路技术标准，推动铁路标准化与科技创新深度融合，进一步发",
+        "title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml",
+        "published": "2026-12-01 23:30",
+        "summary": "中新网温州12月1日电(张益聪)年轻创作者、高校师生、城市主理人……1日，“智汇温州·创意出海”AI内容生态大会在浙江温州国际云软件谷启幕，四大赛事同步启动、两座城市主理人签约落地、SeeBay创作平台用户突破15万名，AIGC产业在此生根",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "从赛场到场景 看机器人如何走进产业一线",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UFgFnyAqFV",
-        "published": "2026-12-01 17:52",
-        "summary": "原标题：聚焦高质量发展｜从赛场到场景 看机器人如何走进产业一线 新华网广州11月30日电（卫韦华 李庆招 关锦恒）赛场上，机器人识别门把手，伸出机械臂开门通行；抓取零件，调整姿态完成插装。赛场外，参赛团队与供应链企业、应用场景方紧锣密鼓开展",
-        "ai": false
-      },
-      {
-        "rank": 4,
-        "title": "习言道｜对党忠诚是共产党人首要的政治品质",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740807.shtml",
-        "published": "2026-12-01 19:00",
-        "summary": "12月1日，中共中央在人民大会堂举行座谈会，纪念朱德同志诞辰140周年。中共中央总书记、国家主席、中央军委主席习近平发表重要讲话。他指出——",
-        "ai": false
-      },
-      {
-        "rank": 5,
         "title": "How China contributes to the global fight against AIDS",
         "source": "CGTN",
         "link": "https://news.cgtn.com/news/2026-12-01/How-China-contributes-to-the-global-fight-against-AIDS-1SvMzPzXGbS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
         "published": "2026-12-01 09:42",
         "summary": "How China contributes to the global fight against AIDS",
         "ai": false
+      },
+      {
+        "rank": 4,
+        "title": "AI-generated charity films join China's national film collection",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-01/AI-generated-charity-films-join-China-s-national-film-collection-1SvL5XxWTIs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-01 08:50",
+        "summary": "AI-generated charity films join China's national film collection",
+        "ai": false
+      },
+      {
+        "rank": 5,
+        "title": "全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml",
+        "published": "2026-12-01 23:14",
+        "summary": "中新社北京12月1日电 (记者 刘大炜)全国台湾同胞投资企业联谊会(简称“台企联”)12月1日在北京召开第七届会员代表大会，选举产生新一届理监事会，韩萤焕当选会长，王尚卿当选监事长。",
+        "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "'Slopaganda' reflects issues in information environment, GFCN experts say",
-        "source": "TASS",
-        "link": "https://tass.com/society/2227445",
-        "published": "2026-12-01 19:13",
-        "summary": "Artificial intelligence has made content creation faster and easier, but it is also being misused to spread false inform",
+        "title": "British factories boosted by spending on AI and defence, survey shows - as it happened",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
+        "published": "2026-12-01 23:24",
+        "summary": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years an",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
-        "published": "2026-11-30 20:00",
-        "summary": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in e",
+        "title": "AI-powered hackers target Canadian government",
+        "source": "RT",
+        "link": "https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-01 21:06",
+        "summary": "Canada has warned of possible government website shutdowns following a suspected AI-assisted cyberattack on federal netw",
         "ai": true
       },
       {
         "rank": 3,
-        "title": "NATO 3.0 needs a bank: Is the DSRB the solution?",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649509-nato-bank-defense-project/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-11-30 23:39",
-        "summary": "Division in US-led military bloc has brought some members to set up a bank in a bid to secure capital for military proje",
-        "ai": false
+        "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
+        "published": "2026-12-01 19:30",
+        "summary": "ByteDance’s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology’s Kling AI as",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
-        "published": "2026-12-01 15:49",
-        "summary": "The former military chief discusses Iran in first known conversation with the US president.",
-        "ai": false
+        "title": "AI investments worldwide may climb above $4 trillion in 2027 — Putin",
+        "source": "TASS",
+        "link": "https://tass.com/politics/2227611",
+        "published": "2026-12-01 21:39",
+        "summary": "The Russian president cautioned that AI investments could carry certain risks",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "Canadian government detects suspected AI-assisted cyberattack",
-        "source": "NPR",
-        "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-        "published": "2026-12-01 14:21",
-        "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intel",
-        "ai": true
+        "title": "Modi government's bills to expand parliament clear first hurdle",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-01 21:35",
+        "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 15,
-      "min": 9,
-      "max": 22,
-      "condition": "晴",
-      "icon": "☀️"
+      "current": 12,
+      "min": 10,
+      "max": 19,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 19,
-      "min": 12,
-      "max": 24,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 16,
+      "min": 14,
+      "max": 20,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "南宁",
-      "current": 22,
-      "min": 19,
+      "current": 21,
+      "min": 20,
       "max": 26,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
-    },
-    {
-      "city": "定西市安定区",
-      "current": 2,
-      "min": -2,
-      "max": 10,
       "condition": "阴",
       "icon": "☁️"
     },
     {
-      "city": "孝感市应城市",
-      "current": 17,
-      "min": 10,
-      "max": 23,
+      "city": "定西市安定区",
+      "current": -1,
+      "min": -4,
+      "max": 14,
       "condition": "大部晴朗",
       "icon": "🌤️"
+    },
+    {
+      "city": "孝感市应城市",
+      "current": 15,
+      "min": 13,
+      "max": 21,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     }
   ]
 }

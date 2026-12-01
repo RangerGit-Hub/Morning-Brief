@@ -1,148 +1,148 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30 11:55",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01 19:27",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "早安！愿努力都有回响，期待都有答案。",
-    "language": "中文",
-    "words": 18
+    "text": "Good morning! Breathe deeply, begin gently, and keep moving forward.",
+    "language": "English",
+    "words": 10
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华",
+        "title": "东西问丨朝戈金：“中餐”申遗成功，一日三餐里藏着怎样的中国？",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/11-30/10739950.shtml",
-        "published": "2026-11-30 11:10",
-        "summary": "中新社北京11月30日电 中共中央对外联络部发言人宣布：应中共中央总书记、中华人民共和国主席习近平邀请，朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩将对中国进行国事访问。(完)",
+        "link": "https://www.chinanews.com.cn/dxw/2026/12-01/10740783.shtml",
+        "published": "2026-12-01 19:01",
+        "summary": "作者 朝戈金 中国社会科学院学部委员、内蒙古大学特聘教授",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "第四届“嘉庚论坛”在上海举行",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
-        "published": "2026-11-30 11:41",
-        "summary": "2026年11月26日，第四届“嘉庚论坛”在上海交通大学召开举行。中国科学院副院长、党组成员，陈嘉庚科学奖基金会副理事长汪克强，中国科学院院士、上海交通大学校长丁奎岭，中国银行党委委员、副行长黄学玲，上海市教育委员会副主任张娣芳，上海市闵行",
+        "title": "我国到2030年将发布实施300项以上铁路技术标准",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UFaQosp3Wn",
+        "published": "2026-12-01 15:09",
+        "summary": "新华社北京12月1日电（记者樊曦、王优玲）记者12月1日从国家铁路局了解到，国家铁路局、市场监管总局近日联合印发《铁路标准化发展“十五五”规划》，提出到2030年，发布实施300项以上铁路技术标准，推动铁路标准化与科技创新深度融合，进一步发",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/11/30/ARTId295stAF8sjYxC3PYg4o261130.shtml",
-        "published": "2026-11-30 10:21",
-        "summary": "新华社北京11月30日电 11月30日，国家主席习近平向联合国教科文组织第21届非遗大会致贺信。 习近平指出，非物质文化遗产是文明绵延赓续的重要见证，是人类文化多样性和创造力的生动体现。中国认真履行《保护非物质文化遗产公约》，不断加强系统性",
+        "title": "从赛场到场景 看机器人如何走进产业一线",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UFgFnyAqFV",
+        "published": "2026-12-01 17:52",
+        "summary": "原标题：聚焦高质量发展｜从赛场到场景 看机器人如何走进产业一线 新华网广州11月30日电（卫韦华 李庆招 关锦恒）赛场上，机器人识别门把手，伸出机械臂开门通行；抓取零件，调整姿态完成插装。赛场外，参赛团队与供应链企业、应用场景方紧锣密鼓开展",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "教育部印发《中小学生人工智能素养框架（2026年版）》",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/11/30/ARTIV8hpWzz8TEK1k1qwE6OC261130.shtml",
-        "published": "2026-11-30 10:09",
-        "summary": "央视网消息： 据教育部网站消息，为深入贯彻全国教育大会和全国基础教育工作会议精神，落实《教育强国建设规划纲要（2024—2035年）》《教育发展“十五五”规划》等部署要求，构建面向智能时代的人工智能素养培育体系，更好提升中小学生人工智能素养",
+        "title": "习言道｜对党忠诚是共产党人首要的政治品质",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740807.shtml",
+        "published": "2026-12-01 19:00",
+        "summary": "12月1日，中共中央在人民大会堂举行座谈会，纪念朱德同志诞辰140周年。中共中央总书记、国家主席、中央军委主席习近平发表重要讲话。他指出——",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
+        "title": "How China contributes to the global fight against AIDS",
         "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-11-30/Ophthalmology-professor-Turning-AI-breakthroughs-into-accessible-care-1Su7USzo5bi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-11-30 10:26",
-        "summary": "Ophthalmology professor: Turning AI breakthroughs into accessible care",
+        "link": "https://news.cgtn.com/news/2026-12-01/How-China-contributes-to-the-global-fight-against-AIDS-1SvMzPzXGbS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-01 09:42",
+        "summary": "How China contributes to the global fight against AIDS",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Hong Kong must tackle data breaches if it wants to be an AI centre",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376099/hong-kong-must-tackle-data-breaches-if-it-wants-be-ai-centre",
-        "published": "2026-11-30 09:30",
-        "summary": "Hong Kong recently came in 11th out of 70 economies in the IMD World Digital and AI Ranking. We are ranked fourth in Asi",
+        "title": "'Slopaganda' reflects issues in information environment, GFCN experts say",
+        "source": "TASS",
+        "link": "https://tass.com/society/2227445",
+        "published": "2026-12-01 19:13",
+        "summary": "Artificial intelligence has made content creation faster and easier, but it is also being misused to spread false inform",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
-        "published": "2026-11-30 06:59",
-        "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
-        "ai": false
-      },
-      {
-        "rank": 3,
-        "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
-        "published": "2026-11-29 21:00",
-        "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting th",
+        "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
+        "published": "2026-11-30 20:00",
+        "summary": "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in e",
         "ai": true
       },
       {
+        "rank": 3,
+        "title": "NATO 3.0 needs a bank: Is the DSRB the solution?",
+        "source": "RT",
+        "link": "https://rt-english.com/news/649509-nato-bank-defense-project/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-11-30 23:39",
+        "summary": "Division in US-led military bloc has brought some members to set up a bank in a bid to secure capital for military proje",
+        "ai": false
+      },
+      {
         "rank": 4,
-        "title": "Spanish general election 2026: live results",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-        "published": "2026-11-30 06:19",
-        "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sá",
+        "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss",
+        "published": "2026-12-01 15:49",
+        "summary": "The former military chief discusses Iran in first known conversation with the US president.",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "UK’s biggest-spending government department confirms it was hit by cyberattack",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/world/europe/article/3376213/uks-biggest-spending-government-department-confirms-it-was-hit-cyberattack",
-        "published": "2026-11-30 04:51",
-        "summary": "Britain’s biggest-spending government department confirmed at the weekend that a cyber incident that prompted it to take",
-        "ai": false
+        "title": "Canadian government detects suspected AI-assisted cyberattack",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+        "published": "2026-12-01 14:21",
+        "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intel",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 18,
+      "current": 15,
       "min": 9,
-      "max": 21,
+      "max": 22,
       "condition": "晴",
       "icon": "☀️"
     },
     {
       "city": "武汉",
-      "current": 20,
+      "current": 19,
       "min": 12,
-      "max": 23,
-      "condition": "晴",
-      "icon": "☀️"
+      "max": 24,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 20,
-      "min": 15,
-      "max": 21,
+      "current": 22,
+      "min": 19,
+      "max": 26,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "定西市安定区",
-      "current": 6,
-      "min": -4,
-      "max": 8,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": 2,
+      "min": -2,
+      "max": 10,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": 20,
-      "min": 12,
-      "max": 22,
-      "condition": "晴",
-      "icon": "☀️"
+      "current": 17,
+      "min": 10,
+      "max": 23,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     }
   ]
 }

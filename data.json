@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02 00:31",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03 01:59",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Un matin lumineux pour une journée simple et heureuse.",
-    "language": "Français",
-    "words": 9
+    "text": "清晨好！愿你精神饱满，生活有序。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北秦皇岛举办",
+        "title": "我国拟制定标准规范人形机器人伦理设计要求",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-01/10741029.shtml",
-        "published": "2026-12-01 23:35",
-        "summary": "中新网秦皇岛12月1日电 (王夏菲)1日，《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北省秦皇岛市山海关中国长城博物馆举办。相关行业代表齐聚长城脚下，就秦皇岛服务长城国家文化公园建设、长城文化资源利用、如何讲好长城故事，",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml",
+        "published": "2026-12-02 23:38",
+        "summary": "工业和信息化部12月2日发布公示，将公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml",
-        "published": "2026-12-01 23:30",
-        "summary": "中新网温州12月1日电(张益聪)年轻创作者、高校师生、城市主理人……1日，“智汇温州·创意出海”AI内容生态大会在浙江温州国际云软件谷启幕，四大赛事同步启动、两座城市主理人签约落地、SeeBay创作平台用户突破15万名，AIGC产业在此生根",
+        "title": "新华时评｜顺势而为加强交通安全治理",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UGci7x7WYk",
+        "published": "2026-12-02 21:08",
+        "summary": "新华社北京12月2日电 题：顺势而为加强交通安全治理 新华社记者孙鹏程 12月2日，第十五个全国交通安全日如约而至。今年主题是“文明交通 共启新程”，其中一个“新”字，点出当下交通治理的时代课题：机动车、驾驶人总量高速增长，非机动车、行人、",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "How China contributes to the global fight against AIDS",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-01/How-China-contributes-to-the-global-fight-against-AIDS-1SvMzPzXGbS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-01 09:42",
-        "summary": "How China contributes to the global fight against AIDS",
+        "title": "法学家、社会活动家朱维究逝世，系中国政法大学行政法学科重要开拓者",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34610472",
+        "published": "2026-12-02 23:04",
+        "summary": "2026年12月2日，中国政法大学发布讣告：著名法学家、社会活动家，中国政法大学教授、博士生导师，原国务院参事，中国国民党革命委员会原中央委员，中国政法大学行政法学科的重要开拓者，全国三八红旗手朱维究同志，因病于2026年12月2日7时40",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "AI-generated charity films join China's national film collection",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-01/AI-generated-charity-films-join-China-s-national-film-collection-1SvL5XxWTIs/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-01 08:50",
-        "summary": "AI-generated charity films join China's national film collection",
+        "title": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-02/10741721.shtml",
+        "published": "2026-12-02 22:49",
+        "summary": "中新网银川12月2日电 (记者 于晶)12月2日，记者从宁夏人力资源和社会保障厅获悉，该单位联合宁夏发展改革委、宁夏公安厅、宁夏财政厅等23个部门印发文件，推出五个方面共17条措施，把工程领域成熟的欠薪治理办法延伸到更多行业，新规自2027",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml",
-        "published": "2026-12-01 23:14",
-        "summary": "中新社北京12月1日电 (记者 刘大炜)全国台湾同胞投资企业联谊会(简称“台企联”)12月1日在北京召开第七届会员代表大会，选举产生新一届理监事会，韩萤焕当选会长，王尚卿当选监事长。",
+        "title": "甘肃张掖甘州区通报风电项目影响兔狲调查结果",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UGf2JP4PHt",
+        "published": "2026-12-02 22:13",
+        "summary": "甘州区人民政府发布情况通报：针对网上关于甘肃黑河润电平山湖风电项目影响兔狲栖息的相关情况，我区高度重视，对网民关注事项开展监测、调查和分析研判，并持续落实野生动物保护措施。现将有关情况通报如下。 我们邀请北京林业大学和中国林业科学研究院野生",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "British factories boosted by spending on AI and defence, survey shows - as it happened",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-        "published": "2026-12-01 23:24",
-        "summary": "British manufacturing upturn gathers pace in November, while eurozone factories expand at fastest rate in 4 1/2 years an",
+        "title": "Did Anthropic just break encryption? - video",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video",
+        "published": "2026-12-03 00:31",
+        "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the pr",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "AI-powered hackers target Canadian government",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649556-canada-ai-cyberattack-government-websites/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-01 21:06",
-        "summary": "Canada has warned of possible government website shutdowns following a suspected AI-assisted cyberattack on federal netw",
+        "title": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+        "published": "2026-12-02 23:27",
+        "summary": "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water",
         "ai": true
       },
       {
         "rank": 3,
-        "title": "ByteDance’s CapCut lands in ChatGPT as Chinese AI firms press advantage in video",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/article/3376451/bytedances-capcut-lands-chatgpt-chinese-ai-firms-press-advantage-video",
-        "published": "2026-12-01 19:30",
-        "summary": "ByteDance’s artificial intelligence-powered tool for video editing, CapCut, has joined Kuaishou Technology’s Kling AI as",
+        "title": "How parents can use AI to their advantage",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/tv-shows/entre-nous/20261202-how-parents-can-use-ai-to-their-advantage",
+        "published": "2026-12-02 23:19",
+        "summary": "Parents are bombarded with talk of AI – whether in the form of discussion on AI chatbots, the use of AI in schools, how ",
         "ai": true
       },
       {
         "rank": 4,
-        "title": "AI investments worldwide may climb above $4 trillion in 2027 — Putin",
-        "source": "TASS",
-        "link": "https://tass.com/politics/2227611",
-        "published": "2026-12-01 21:39",
-        "summary": "The Russian president cautioned that AI investments could carry certain risks",
+        "title": "DeepSeek open-sources code to run AI models on Huawei chips amid US Nvidia scrutiny",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny",
+        "published": "2026-12-02 16:30",
+        "summary": "Artificial intelligence start-up DeepSeek announced a milestone in running its models on Huawei Technologies’ chips, as ",
         "ai": true
       },
       {
         "rank": 5,
-        "title": "Modi government's bills to expand parliament clear first hurdle",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-01 21:35",
-        "summary": "The bills have been passed in the parliament's lower House and will go to the upper House for approval.",
-        "ai": false
+        "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+        "published": "2026-12-02 15:00",
+        "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 12,
-      "min": 10,
-      "max": 19,
+      "current": 13,
+      "min": 12,
+      "max": 18,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 16,
-      "min": 14,
-      "max": 20,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": 14,
+      "min": 12,
+      "max": 21,
+      "condition": "雾",
+      "icon": "🌫️"
     },
     {
       "city": "南宁",
       "current": 21,
       "min": 20,
-      "max": 26,
+      "max": 27,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -1,
+      "current": -3,
       "min": -4,
-      "max": 14,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "max": 10,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": 15,
-      "min": 13,
+      "current": 12,
+      "min": 11,
       "max": 21,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "condition": "阴",
+      "icon": "☁️"
     }
   ]
 }

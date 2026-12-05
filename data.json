@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04 05:57",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05 12:02",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Wake with purpose and carry a little sunshine into the world.",
-    "language": "English",
-    "words": 11
+    "text": "Bonjour ! Respirez, souriez et accueillez les possibilités du jour.",
+    "language": "Français",
+    "words": 10
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
+        "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
-        "published": "2026-12-03 23:03",
-        "summary": "中新网南宁12月3日电(黄艳梅 杨彩虹)广西壮族自治区卫生健康委员会3日举行新闻发布会介绍，广西已形成示范引领、多点拓展、梯次推进、全域提质的公立医院改革发展新格局，改革覆盖面、影响力持续扩大，更好地满足民众就近享有优质医疗服务的美好期盼。",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+        "published": "2026-12-05 11:03",
+        "summary": "中新社北京12月5日电 综合消息：乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
-        "published": "2026-12-03 23:23",
-        "summary": "中新网杭州12月3日电(鲍梦妮)12月3日至5日，第八届浙江国际智慧交通产业博览会在杭州举办。本届大会以“勇当开路先锋 共绘交通新篇”为主题，集中展示432项交通领域新技术、新产品、新装备，勾勒智慧交通发展新图景。",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
+        "published": "2026-12-05 11:33",
+        "summary": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨；辽宁南部、山西东部等局地",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Photo exhibition marks 75 years of Xizang's peaceful liberation",
+        "title": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
         "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-03/Photo-exhibition-marks-75-years-of-Xizang-s-peaceful-liberation-1Syhc7czAOc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-03 10:03",
-        "summary": "Photo exhibition marks 75 years of Xizang's peaceful liberation",
+        "link": "https://news.cgtn.com/news/2026-12-04/Latest-AI-advances-to-be-unveiled-at-2026-Tengchong-Scientists-Forum-1SBF3mnG3Yc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-04 22:37",
+        "summary": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "中国—东盟经贸中心与首批企业出海服务生态伙伴签约",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-03/10742378.shtml",
-        "published": "2026-12-03 22:54",
-        "summary": "中新网南宁12月3日电 (黄令妍)“自贸3.0启新程 桂企出海链全球——广西企业出海生态伙伴大会”3日在南宁举办。大会启动企业出海服务生态伙伴计划，发布中国—东盟经贸中心首批企业出海服务生态伙伴名单和服务能力清单。中国—东盟经贸中心与首批3",
+        "title": "The world's fastest high-speed train completes design finalization",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-05 10:19",
+        "summary": "The world's fastest high-speed train completes design finalization",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
-        "published": "2026-12-04 00:50",
-        "summary": "视频：【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧来源：中央广电总台国际在线",
+        "title": "新闻联播 2026/12/04",
+        "source": "央视网-新闻联播",
+        "link": "https://tv.cctv.com/lm/xwlb/day/20261204.shtml",
+        "published": "2026-12-04 19:00",
+        "summary": "《新闻联播》 20261204 19:00 ⏱00:30:02 [视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 ⏱00:05:53 [视频]纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席 ⏱00:01:0",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
         "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-04 05:35",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese s",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05 10:34",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Is the UK government prepared for an AI attack? – podcast",
+        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
         "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
-        "published": "2026-12-03 23:39",
-        "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on t",
+        "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
+        "published": "2026-12-05 02:12",
+        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just l",
         "ai": true
       },
       {
         "rank": 3,
-        "title": "EAEU trade with Pakistan could grow by $1-2 bln if two ink deal",
-        "source": "TASS",
-        "link": "https://tass.com/economy/2229059",
-        "published": "2026-12-03 21:24",
-        "summary": "According to Minister in charge of Trade of the Eurasian Economic Commission Andrey Slepnev, the current trade volume do",
-        "ai": false
+        "title": "French presidential hopefuls to set out visions for AI at Paris summit",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
+        "published": "2026-12-04 22:52",
+        "summary": "It is the second and final day of the Adopt AI Summit in Paris, bringing together over 20,000 attendees, 2,000 CEOs, and",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "US wants dominance over global chip trade – Rachel Marsden (VIDEO)",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649608-us-eu-chips-match/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-03 15:50",
-        "summary": "The US is trying to appoint itself as an overseer of the global chip trade, RT contributor Rachel Marsden has said Read ",
-        "ai": false
+        "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+        "published": "2026-12-05 05:52",
+        "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an a",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "Russia has reason to believe transcript of Macron-Burnham's talk authentic — Lavrov",
-        "source": "TASS",
-        "link": "https://tass.com/politics/2229269",
-        "published": "2026-12-04 02:55",
-        "summary": "As the Russian foreign minister noted, the United Kingdom’s prime minister and French president are now trying to exoner",
-        "ai": false
+        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05 05:14",
+        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": null,
-      "min": null,
-      "max": null,
-      "condition": "暂不可用",
-      "icon": "🌡️"
+      "current": 26,
+      "min": 16,
+      "max": 26,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "武汉",
-      "current": null,
-      "min": null,
-      "max": null,
-      "condition": "暂不可用",
-      "icon": "🌡️"
+      "current": 24,
+      "min": 15,
+      "max": 24,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     },
     {
       "city": "南宁",
-      "current": null,
-      "min": null,
-      "max": null,
-      "condition": "暂不可用",
-      "icon": "🌡️"
+      "current": 27,
+      "min": 22,
+      "max": 29,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": null,
-      "min": null,
-      "max": null,
-      "condition": "暂不可用",
-      "icon": "🌡️"
+      "current": 11,
+      "min": -2,
+      "max": 13,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": null,
-      "min": null,
-      "max": null,
-      "condition": "暂不可用",
-      "icon": "🌡️"
+      "current": 21,
+      "min": 14,
+      "max": 22,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     }
   ]
 }

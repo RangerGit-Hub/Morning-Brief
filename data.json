@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05 12:02",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 11:40",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Respirez, souriez et accueillez les possibilités du jour.",
-    "language": "Français",
-    "words": 10
+    "text": "早安！愿今天多些惊喜，少些烦恼。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
-        "published": "2026-12-05 11:03",
-        "summary": "中新社北京12月5日电 综合消息：乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。",
+        "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
+        "published": "2026-12-06 08:00",
+        "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·183舰正式亮相中国航展，人民海军055型导弹驱逐舰首次向公众开放。 ·CR450动车组完成设计定型，试验时速450公里，主要技术指标国际领先。 ·天问二号探测器",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "中东部大范围雨雪来袭 中国气象局启动暴雪寒潮强对流四级应急响应",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743215.shtml",
-        "published": "2026-12-05 11:33",
-        "summary": "中国天气网讯 12月5日至8日，中东部将出现大范围雨雪天气，陕西中北部、甘肃南部、山西、河北北部、河南中北部、内蒙古中西部等局地有大到暴雪，河南南部、安徽中南部、江苏中南部、江西东部、浙江、福建北部等局地有大到暴雨；辽宁南部、山西东部等局地",
+        "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/05/ARTI6DqYnFIv1HRfM9UagsQ8261205.shtml",
+        "published": "2026-12-05 14:34",
+        "summary": "12月5日上午，国务院安委会办公室召开全国安全防范工作视频会议。会议通报了福建宁德福鼎段吉坑隧道车辆着火事故，要求全力救治伤员，做好善后处置工作，尽快查明事故原因，严肃追究事故责任。 国务院安委会决定对该起事故查处挂牌督办。 （总台央视记者",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-04/Latest-AI-advances-to-be-unveiled-at-2026-Tengchong-Scientists-Forum-1SBF3mnG3Yc/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-04 22:37",
-        "summary": "Latest AI advances to be unveiled at 2026 Tengchong Scientists Forum",
+        "title": "【好评中国】从“各有所长”到“聚而成强”，世界级产业集群厚植制造强国根基",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UJarst84Iy",
+        "published": "2026-12-06 11:02",
+        "summary": "制造强国，集群向新。12月4日，2026年国家先进制造业集群名单公布，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等16个集群入选。至此，我国国家先进制造业集群达到96个。随着全球产业分工日益精细、技术创新日益复杂，制造业竞争正在",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "The world's fastest high-speed train completes design finalization",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-05 10:19",
-        "summary": "The world's fastest high-speed train completes design finalization",
+        "title": "中央气象台：北方降雪进入最强时段 安徽江苏警惕局地强对流天气",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UJa0IPBqC3",
+        "published": "2026-12-06 10:37",
+        "summary": "北方降雪进入最强时段 安徽江苏警惕局地强对流天气 昨日（5日），中东部地区天气复杂多样，其中内蒙古东部、黑龙江东南部、吉林、辽宁等地出现小到中雪或雨夹雪，局地大雪；江苏中北部、安徽中北部、湖北东部等地出现大到暴雨，最大小时降水量30～70毫",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "新闻联播 2026/12/04",
+        "title": "新闻联播 2026/12/05",
         "source": "央视网-新闻联播",
-        "link": "https://tv.cctv.com/lm/xwlb/day/20261204.shtml",
-        "published": "2026-12-04 19:00",
-        "summary": "《新闻联播》 20261204 19:00 ⏱00:30:02 [视频]【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化 ⏱00:05:53 [视频]纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席 ⏱00:01:0",
+        "link": "https://tv.cctv.com/lm/xwlb/day/20261205.shtml",
+        "published": "2026-12-05 19:00",
+        "summary": "《新闻联播》 20261205 19:00 ⏱00:30:02 [视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进 ⏱00:06:19 [视频]丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05 10:34",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
+        "source": "Sky News",
+        "link": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
+        "published": "2026-12-06 08:00",
+        "summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine d",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-        "published": "2026-12-05 02:12",
-        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just l",
-        "ai": true
+        "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+        "published": "2026-12-06 03:42",
+        "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "French presidential hopefuls to set out visions for AI at Paris summit",
+        "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
         "source": "France 24",
-        "link": "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit",
-        "published": "2026-12-04 22:52",
-        "summary": "It is the second and final day of the Adopt AI Summit in Paris, bringing together over 20,000 attendees, 2,000 CEOs, and",
-        "ai": true
+        "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
+        "published": "2026-12-05 23:30",
+        "summary": "Ethiopian Prime Minister Abiy Ahmed could remain in power until 2039. On Thursday, Parliament passed a sweeping constitu",
+        "ai": false
       },
       {
         "rank": 4,
-        "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+        "title": "Should AI critique writing and check uniforms in Hong Kong schools?",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
-        "published": "2026-12-05 05:52",
-        "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world’s biggest artificial intelligence chipmaker, announced an a",
+        "link": "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
+        "published": "2026-12-05 12:26",
+        "summary": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam",
         "ai": true
       },
       {
         "rank": 5,
-        "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05 05:14",
-        "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-        "ai": true
+        "title": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment",
+        "published": "2026-12-06 10:35",
+        "summary": "South Korea’s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the w",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 26,
-      "min": 16,
-      "max": 26,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": 16,
+      "min": 14,
+      "max": 18,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     },
     {
       "city": "武汉",
-      "current": 24,
-      "min": 15,
-      "max": 24,
+      "current": 16,
+      "min": 11,
+      "max": 18,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "南宁",
-      "current": 27,
-      "min": 22,
-      "max": 29,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 28,
+      "min": 20,
+      "max": 30,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "定西市安定区",
-      "current": 11,
-      "min": -2,
-      "max": 13,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": -3,
+      "min": -4,
+      "max": 0,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     },
     {
       "city": "孝感市应城市",
-      "current": 21,
-      "min": 14,
-      "max": 22,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 14,
+      "min": 9,
+      "max": 14,
+      "condition": "雷阵雨",
+      "icon": "⛈️"
     }
   ]
 }

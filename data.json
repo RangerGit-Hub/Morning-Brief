@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06 11:40",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07 11:58",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "早安！愿今天多些惊喜，少些烦恼。",
-    "language": "中文",
-    "words": 16
+    "text": "Good morning! May your plans flow and your spirits stay high.",
+    "language": "English",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "【8点见】国务院安委会挂牌督办福鼎隧道事故",
+        "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/06/ARTICeIDpsnvG8dCApFETdRS261206.shtml",
-        "published": "2026-12-06 08:00",
-        "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·183舰正式亮相中国航展，人民海军055型导弹驱逐舰首次向公众开放。 ·CR450动车组完成设计定型，试验时速450公里，主要技术指标国际领先。 ·天问二号探测器",
+        "link": "https://news.cctv.com/2026/12/07/ARTIUv8elcD9vAZAf4cWYDXs261207.shtml",
+        "published": "2026-12-07 10:35",
+        "summary": "第十六届中国国际航空航天博览会（中国航展）12月7日上午在广东珠海开幕。 本届航展以“一展三区”的全新面貌登场，构建起全域联动的展示新格局。吸引了来自近50个国家和地区的1100余家企业参加，参展装备超3000件。此外，一系列专业会议论坛、",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+        "title": "职业教育如何锚定AI时代新坐标",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/05/ARTI6DqYnFIv1HRfM9UagsQ8261205.shtml",
-        "published": "2026-12-05 14:34",
-        "summary": "12月5日上午，国务院安委会办公室召开全国安全防范工作视频会议。会议通报了福建宁德福鼎段吉坑隧道车辆着火事故，要求全力救治伤员，做好善后处置工作，尽快查明事故原因，严肃追究事故责任。 国务院安委会决定对该起事故查处挂牌督办。 （总台央视记者",
+        "link": "https://news.cctv.com/2026/12/07/ARTIStvsYJnlpHqQbpNq5ZoE261207.shtml",
+        "published": "2026-12-07 06:52",
+        "summary": "在人工智能重塑产业与教育的当下，与产业紧密结合的职业教育该何去何从？近日，全国高等职业学校校长联席会议2026年年会在浙江宁波举行，近1200名职教工作者、行业企业代表围绕“以产定教 融合贯通 特色发展”主题展开探讨。 “职业教育未来的核心",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "【好评中国】从“各有所长”到“聚而成强”，世界级产业集群厚植制造强国根基",
+        "title": "我国电力装备出口结构持续优化",
         "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UJarst84Iy",
-        "published": "2026-12-06 11:02",
-        "summary": "制造强国，集群向新。12月4日，2026年国家先进制造业集群名单公布，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等16个集群入选。至此，我国国家先进制造业集群达到96个。随着全球产业分工日益精细、技术创新日益复杂，制造业竞争正在",
+        "link": "https://china.huanqiu.com/article/4UKQutOW5at",
+        "published": "2026-12-07 11:18",
+        "summary": "央视网消息 （新闻联播）：今年以来，中国电力装备出口结构持续优化，高端产品出海步伐加快。 今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。不过，相比较于普通电网上的变压器，眼前这些专为算力中心打造",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "中央气象台：北方降雪进入最强时段 安徽江苏警惕局地强对流天气",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UJa0IPBqC3",
-        "published": "2026-12-06 10:37",
-        "summary": "北方降雪进入最强时段 安徽江苏警惕局地强对流天气 昨日（5日），中东部地区天气复杂多样，其中内蒙古东部、黑龙江东南部、吉林、辽宁等地出现小到中雪或雨夹雪，局地大雪；江苏中北部、安徽中北部、湖北东部等地出现大到暴雨，最大小时降水量30～70毫",
+        "title": "京津冀多地强降雪 铁路部门除雪打冰保畅通",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-07/10744102.shtml",
+        "published": "2026-12-07 11:43",
+        "summary": "中新网石家庄12月7日电 (赵丹媚 邢璐)中国铁路北京局集团有限公司(以下简称“国铁北京局”)7日消息，近日，北京、天津、石家庄、张家口等多地迎来中到大雪，局地暴雪。国铁北京局各系统各单位以雪为令、迅速响应，加强线路设备检查和旅客运输组织，",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "新闻联播 2026/12/05",
-        "source": "央视网-新闻联播",
-        "link": "https://tv.cctv.com/lm/xwlb/day/20261205.shtml",
-        "published": "2026-12-05 19:00",
-        "summary": "《新闻联播》 20261205 19:00 ⏱00:30:02 [视频]【勇毅前行开新局——2026年中国经济回望】全国统一大市场建设向纵深推进 ⏱00:06:19 [视频]丁薛祥出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛并会见",
+        "title": "海内外专家学者聚穗研讨智慧公共卫生与医防管融合",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744103.shtml",
+        "published": "2026-12-07 11:37",
+        "summary": "中新网广州12月7日电(许青青 姚轩)据广东药科大学7日介绍，由该校主办、“一带一路”国际医学教育合作平台与中俄医科大学联盟支持的2026国际产学研用合作会议日前在该校举行。来自中国、美国、马来西亚、澳大利亚等国家和地区的专家学者及师生代表",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "MI6 chief warns of weaponised Russian lies boosted by AI during key election year",
-        "source": "Sky News",
-        "link": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
-        "published": "2026-12-06 08:00",
-        "summary": "The UK expects Russia to unleash a barrage of weaponised lies next year in an attempt to create division and undermine d",
+        "title": "French out, AI in? What to teach kids in 2026 – podcast",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast",
+        "published": "2026-12-07 11:00",
+        "summary": "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rare",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-        "published": "2026-12-06 03:42",
-        "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
-        "ai": false
+        "title": "US government seeks oversight of AI cryptography work, Altman says",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman",
+        "published": "2026-12-07 09:40",
+        "summary": "OpenAI CEO Sam Altman said the US government wants to oversee leading artificial intelligence companies’ work on cryptog",
+        "ai": true
       },
       {
         "rank": 3,
-        "title": "Ethiopia: Major constitutional reform paves the way for PM Abiy Ahmed to become president",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/ethiopia-major-constitutional-reform-paves-the-way-for-pm-abiy-ahmed-to-become-president",
-        "published": "2026-12-05 23:30",
-        "summary": "Ethiopian Prime Minister Abiy Ahmed could remain in power until 2039. On Thursday, Parliament passed a sweeping constitu",
+        "title": "Eisenkot announces new government in Israel, set to unseat Netanyahu",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3377043/israels-eisenkot-announces-new-government-set-unseat-netanyahu",
+        "published": "2026-12-07 04:01",
+        "summary": "Gadi Eisenkot, the ⁠ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel’s president on ",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Should AI critique writing and check uniforms in Hong Kong schools?",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/education/article/3376930/should-ai-critique-writing-and-check-uniforms-hong-kong-schools",
-        "published": "2026-12-05 12:26",
-        "summary": "A growing number of Hong Kong secondary schools are integrating AI into classrooms, using the technology to analyse exam",
+        "title": "Marine Le Pen calls for AI labelling rules, which the EU already has",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/marine-le-pen-calls-for-ai-labelling-rules-which-the-eu-already-has",
+        "published": "2026-12-06 22:31",
+        "summary": "Five candidates for France's 2027 presidential election faced off over artificial intelligence at a major tech summit in",
         "ai": true
       },
       {
         "rank": 5,
-        "title": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
+        "title": "Gambia’s president clinches controversial third term",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/asia/east-asia/article/3376998/south-korean-minister-nominee-apologises-over-dirtiest-singaporeans-comment",
-        "published": "2026-12-06 10:35",
-        "summary": "South Korea’s nominee for interior minister apologised on Sunday for past comments describing Singapore as home to the w",
+        "link": "https://www.scmp.com/news/world/africa/article/3377054/gambias-president-clinches-controversial-third-term",
+        "published": "2026-12-07 10:01",
+        "summary": "Gambia’s President Adama Barrow secured a third term on Sunday in the West African country’s election, despite voter con",
         "ai": false
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": 16,
-      "min": 14,
-      "max": 18,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 12,
+      "min": 7,
+      "max": 15,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 16,
-      "min": 11,
-      "max": 18,
+      "current": 7,
+      "min": 5,
+      "max": 10,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "南宁",
       "current": 28,
-      "min": 20,
+      "min": 21,
       "max": 30,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -3,
-      "min": -4,
-      "max": 0,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": -4,
+      "min": -5,
+      "max": -3,
+      "condition": "小雪",
+      "icon": "🌨️"
     },
     {
       "city": "孝感市应城市",
-      "current": 14,
-      "min": 9,
-      "max": 14,
-      "condition": "雷阵雨",
-      "icon": "⛈️"
+      "current": 6,
+      "min": 4,
+      "max": 8,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     }
   ]
 }

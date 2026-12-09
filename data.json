@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 15:59",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 15:26",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Que cette nouvelle journée vous offre paix et inspiration.",
-    "language": "Français",
-    "words": 9
+    "text": "晨光已至，愿你心情明朗，一路向前。",
+    "language": "中文",
+    "words": 17
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "科创向新、外贸向稳、养老向暖：深化“五聚力五优化”行动，江苏中行书写金融服务新答卷",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34652560",
-        "published": "2026-12-08 15:42",
-        "summary": "近年来，中国银行江苏省分行（以下简称：“江苏中行”）深入贯彻落实金融“五篇大文章”工作部署，积极践行江苏金融监管局“五聚力五优化”行动，立足江苏经济社会发展实际，聚焦科技创新、外贸发展和养老民生重点领域，持续优化金融资源配置，以专业高效、有",
+        "title": "国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745511.shtml",
+        "published": "2026-12-09 15:19",
+        "summary": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办例行新闻发布会9日在北京举行，发言人朱凤莲应询表示，欢迎更多台湾文艺工作者、台湾作家加入到大陆各类文化、艺术类社团，参与大陆文化事业发展。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "招商引资后提供租赁的扶贫厂房手续不全？连云港杨集镇政府：历史遗留问题，正向租户追讨租金",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34647919",
-        "published": "2026-12-08 12:08",
-        "summary": "12月7日李女士反映，她的一个食品项目被江苏连云港灌云县杨集镇政府招商引资，镇政府提供扶贫厂房，但她租赁装修后发现住建、消防手续没有。杨集镇政府相关负责人称，厂房手续正在补办，镇政府正在通过法律途径追讨租金。",
+        "title": "“AI遇到生命健康” 浙企共话AI医疗落地",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/jk/2026/12-09/10745492.shtml",
+        "published": "2026-12-09 14:52",
+        "summary": "中新网杭州12月9日电 (张斌)“中小企业的机会在垂直细分领域。”浙江信网真科技股份有限公司董事长兼总经理王真震8日在杭州说。",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "这份名单，关系我国产业发展主动权",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744894.shtml",
-        "published": "2026-12-08 15:48",
-        "summary": "12月4日，工业和信息化部公布2026年国家先进制造业集群名单，上海人工智能集群、杭甬绍台机器人集群、广深珠低空装备集群等16个集群入选。至此，我国已累计培育96个国家先进制造业集群，覆盖高端装备制造、新一代信息技术、新材料、消费品和汽车等",
+        "title": "Art exhibition showcases creativity of young people with disabilities",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-09/Art-exhibition-showcases-creativity-of-young-people-with-disabilities-1SJcsWuzeTK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-09 10:52",
+        "summary": "An art exhibition featuring 200 original paintings by children and teenagers with disabilities from across China opened ",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "2026两岸企业家峰会年会召开 王沪宁致信祝贺",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-08/10744862.shtml",
-        "published": "2026-12-08 15:26",
-        "summary": "新华社厦门12月8日电 2026两岸企业家峰会年会8日在厦门市举行。中共中央政治局常委、全国政协主席王沪宁向两岸企业家峰会理事会发贺信，代表习近平总书记和中共中央，对年会召开表示祝贺，向峰会全体会员和与会嘉宾致以问候。",
+        "title": "Airshow China highlights advances in China's military modernization",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-09/Airshow-China-highlights-advances-in-China-s-military-modernization-1SJatLEOYw0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-09 10:29",
+        "summary": "Airshow China highlights advances in China's military modernization",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "COMAC secures orders for 250 planes at 16th Airshow China",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-08/COMAC-secures-orders-for-250-planes-at-16th-Airshow-China-1SGzWgZdklO/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-08 10:04",
-        "summary": "COMAC secures orders for 250 planes at 16th Airshow China",
+        "title": "国台办：“地狱景象”言论暴露美方一些势力险恶用心",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745510.shtml",
+        "published": "2026-12-09 15:18",
+        "summary": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办发言人朱凤莲9日在北京表示，台湾是全体中国人民的台湾，两岸同胞应当携手反对“台独”分裂活动和外部势力干涉，决不允许民进党当局勾连外部势力把台湾变成“地狱”，决不允许把台湾同胞变成“战",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Visits to BoM website halved since contentious redesign that cost $96.5m",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
-        "published": "2026-12-08 15:44",
-        "summary": "Drop reflects more people shifting to app and changes to how information is accessed online, including AI overviews, Bur",
+        "title": "Russian army uses AI tech in drones, information processing — deputy defense chief",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2231665",
+        "published": "2026-12-09 15:13",
+        "summary": "AI is also used in identifying the enemy",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "India aims to become global defense manufacturing hub — defense minister",
-        "source": "TASS",
-        "link": "https://tass.com/world/2230823",
-        "published": "2026-12-07 22:35",
-        "summary": "According to Rajnath Singh, India aims to achieve an annual defense production output of $32.35 billion and defense expo",
-        "ai": false
+        "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
+        "published": "2026-12-09 00:32",
+        "summary": "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China deali",
+        "ai": true
       },
       {
         "rank": 3,
-        "title": "UK’s nuclear umbrella in Ukraine to unleash nuclear war — Russian lawmaker",
-        "source": "TASS",
-        "link": "https://tass.com/politics/2231035",
-        "published": "2026-12-08 14:53",
-        "summary": "According to Viktor Vodolatsky, if the UK's nuclear weapons end up in Ukraine, it would mean the start of large-scale ho",
-        "ai": false
+        "title": "South Korean military aims for AI deterrent ‘more powerful than nuclear weapons’",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/week-asia/politics/article/3377359/south-korean-military-aims-ai-deterrent-more-powerful-nuclear-weapons",
+        "published": "2026-12-09 11:00",
+        "summary": "South Korea is betting on artificial intelligence to compensate for a shrinking pool of soldiers, but analysts warn that",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/business/banking-finance/article/3377211/hefei-kuxin-microelectronics-share-price-climbs-best-first-day-performance-quarter",
-        "published": "2026-12-08 10:03",
-        "summary": "Shares of Hefei Kuxin Microelectronics, a Chinese chip designer backed by semiconductor giant GigaDevice Semiconductor, ",
+        "title": "Satellite images show Russian military infrastructure build-up on Finnish border",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
+        "published": "2026-12-09 04:29",
+        "summary": "New satellite images show that Russia is expanding military sites along NATO's northeastern flank. Reuters published the",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
-        "published": "2026-12-08 07:36",
-        "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending ",
+        "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+        "published": "2026-12-09 13:12",
+        "summary": "Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that s",
         "ai": true
       }
     ]
@@ -107,40 +107,40 @@
     {
       "city": "南京",
       "current": 7,
-      "min": 4,
-      "max": 8,
+      "min": 3,
+      "max": 7,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "武汉",
-      "current": 4,
-      "min": 3,
-      "max": 5,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 6,
+      "min": 2,
+      "max": 6,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 29,
-      "min": 21,
-      "max": 29,
+      "current": 17,
+      "min": 15,
+      "max": 23,
+      "condition": "阴",
+      "icon": "☁️"
+    },
+    {
+      "city": "定西市安定区",
+      "current": 2,
+      "min": -11,
+      "max": 2,
       "condition": "雾",
       "icon": "🌫️"
     },
     {
-      "city": "定西市安定区",
-      "current": -3,
-      "min": -7,
-      "max": -3,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
-    },
-    {
       "city": "孝感市应城市",
-      "current": 4,
-      "min": 2,
-      "max": 4,
+      "current": 6,
+      "min": 1,
+      "max": 6,
       "condition": "阴",
       "icon": "☁️"
     }

@@ -1,146 +1,146 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09 15:26",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10 19:00",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "晨光已至，愿你心情明朗，一路向前。",
-    "language": "中文",
-    "words": 17
+    "text": "Today is a clean page—fill it with something worthwhile.",
+    "language": "English",
+    "words": 9
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "国台办：欢迎更多台湾文艺工作者、作家加入大陆文艺社团",
+        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745511.shtml",
-        "published": "2026-12-09 15:19",
-        "summary": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办例行新闻发布会9日在北京举行，发言人朱凤莲应询表示，欢迎更多台湾文艺工作者、台湾作家加入到大陆各类文化、艺术类社团，参与大陆文化事业发展。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
+        "published": "2026-12-10 18:10",
+        "summary": "原标题：中央经济工作会议在北京举行",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "“AI遇到生命健康” 浙企共话AI医疗落地",
+        "title": "肖捷将出席马来西亚东海岸铁路运营启动仪式",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/jk/2026/12-09/10745492.shtml",
-        "published": "2026-12-09 14:52",
-        "summary": "中新网杭州12月9日电 (张斌)“中小企业的机会在垂直细分领域。”浙江信网真科技股份有限公司董事长兼总经理王真震8日在杭州说。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746334.shtml",
+        "published": "2026-12-10 17:54",
+        "summary": "中新社北京12月10日电 (记者 郭超凯)中国外交部发言人10日宣布，应马方邀请，全国人大常委会副委员长肖捷将代表中方出席12月12日在马来西亚举行的东海岸铁路运营启动仪式。(完)",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Art exhibition showcases creativity of young people with disabilities",
+        "title": "Polish entrepreneurs seek export opportunities in Shanghai",
         "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-09/Art-exhibition-showcases-creativity-of-young-people-with-disabilities-1SJcsWuzeTK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-09 10:52",
-        "summary": "An art exhibition featuring 200 original paintings by children and teenagers with disabilities from across China opened ",
+        "link": "https://news.cgtn.com/news/2026-12-10/Polish-entrepreneurs-seek-export-opportunities-in-Shanghai-1SJKKBCaSSA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-10 09:15",
+        "summary": "Polish entrepreneurs seek export opportunities in Shanghai",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Airshow China highlights advances in China's military modernization",
+        "title": "Chinese legislator calls for compassion amid humanitarian crises",
         "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-09/Airshow-China-highlights-advances-in-China-s-military-modernization-1SJatLEOYw0/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-09 10:29",
-        "summary": "Airshow China highlights advances in China's military modernization",
+        "link": "https://news.cgtn.com/news/2026-12-10/Chinese-legislator-calls-for-compassion-amid-humanitarian-crises-1SKFeqohVHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-10 09:06",
+        "summary": "He Wei, vice chairman of the National People's Congress Standing Committee of China, attended the High-Level Conference ",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "国台办：“地狱景象”言论暴露美方一些势力险恶用心",
+        "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-09/10745510.shtml",
-        "published": "2026-12-09 15:18",
-        "summary": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办发言人朱凤莲9日在北京表示，台湾是全体中国人民的台湾，两岸同胞应当携手反对“台独”分裂活动和外部势力干涉，决不允许民进党当局勾连外部势力把台湾变成“地狱”，决不允许把台湾同胞变成“战",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
+        "published": "2026-12-10 18:00",
+        "summary": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Russian army uses AI tech in drones, information processing — deputy defense chief",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2231665",
-        "published": "2026-12-09 15:13",
-        "summary": "AI is also used in identifying the enemy",
+        "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+        "published": "2026-12-10 18:42",
+        "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public ",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "AI companies are fueling fears of catastrophe. The US government is finally responding",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response",
-        "published": "2026-12-09 00:32",
-        "summary": "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China deali",
-        "ai": true
+        "title": "US Senate fails to advance funding bill as government shutdown looms",
+        "source": "RT",
+        "link": "https://rt-english.com/news/649898-senate-fails-stopgap-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-10 09:12",
+        "summary": "The US Senate has failed to advance a government funding package amid disagreements over military spending and restricti",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "South Korean military aims for AI deterrent ‘more powerful than nuclear weapons’",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/week-asia/politics/article/3377359/south-korean-military-aims-ai-deterrent-more-powerful-nuclear-weapons",
-        "published": "2026-12-09 11:00",
-        "summary": "South Korea is betting on artificial intelligence to compensate for a shrinking pool of soldiers, but analysts warn that",
+        "title": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
+        "published": "2026-12-10 17:22",
+        "summary": "Growing use of artificial intelligence (AI) heralds a new age of warfare that will transform how conflicts are waged, Fr",
         "ai": true
       },
       {
         "rank": 4,
-        "title": "Satellite images show Russian military infrastructure build-up on Finnish border",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/satellite-images-show-russian-military-infrastructure-build-up-on-finnish-border",
-        "published": "2026-12-09 04:29",
-        "summary": "New satellite images show that Russia is expanding military sites along NATO's northeastern flank. Reuters published the",
-        "ai": false
+        "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+        "published": "2026-12-10 13:38",
+        "summary": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the ",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
-        "published": "2026-12-09 13:12",
-        "summary": "Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that s",
-        "ai": true
+        "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+        "published": "2026-12-10 09:31",
+        "summary": "Israel will get a new prime minister on Thursday if parliament votes to approve opposition leader Gadi Eisenkot’s govern",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 7,
-      "min": 3,
-      "max": 7,
+      "current": 6,
+      "min": 2,
+      "max": 8,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "武汉",
-      "current": 6,
-      "min": 2,
-      "max": 6,
+      "current": 7,
+      "min": 1,
+      "max": 8,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 17,
-      "min": 15,
-      "max": 23,
+      "current": 16,
+      "min": 12,
+      "max": 18,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -5,
+      "min": -6,
+      "max": -1,
       "condition": "阴",
       "icon": "☁️"
     },
     {
-      "city": "定西市安定区",
-      "current": 2,
-      "min": -11,
-      "max": 2,
-      "condition": "雾",
-      "icon": "🌫️"
-    },
-    {
       "city": "孝感市应城市",
       "current": 6,
-      "min": 1,
-      "max": 6,
+      "min": -1,
+      "max": 9,
       "condition": "阴",
       "icon": "☁️"
     }

@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10 19:00",
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11 19:53",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Today is a clean page—fill it with something worthwhile.",
-    "language": "English",
-    "words": 9
+    "text": "Bonjour ! Prenez soin de vous et savourez les petits bonheurs.",
+    "language": "Français",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
-        "published": "2026-12-10 18:10",
-        "summary": "原标题：中央经济工作会议在北京举行",
+        "title": "上海市委常委会扩大会议传达中央经济工作会议精神",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34677480",
+        "published": "2026-12-11 19:30",
+        "summary": "上海市委常委会今天（12月11日）下午举行扩大会议，传达中央经济工作会议精神。市委书记张国清主持会议并强调， 要深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，用党中央对国内外经济形势的科学判断统一思想，深刻领会党中央对明年工作",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "肖捷将出席马来西亚东海岸铁路运营启动仪式",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-10/10746334.shtml",
-        "published": "2026-12-10 17:54",
-        "summary": "中新社北京12月10日电 (记者 郭超凯)中国外交部发言人10日宣布，应马方邀请，全国人大常委会副委员长肖捷将代表中方出席12月12日在马来西亚举行的东海岸铁路运营启动仪式。(完)",
+        "title": "时政新闻眼丨明年经济工作怎么干？这场会议划出重点",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/11/ARTI23zKavTs3i3H40LoFfnj261211.shtml",
+        "published": "2026-12-11 08:27",
+        "summary": "12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 年终岁末，这场会议既是对一年奋斗的回望，更是对新一年征程的谋划。面对发展环境的新变化，处",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Polish entrepreneurs seek export opportunities in Shanghai",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-10/Polish-entrepreneurs-seek-export-opportunities-in-Shanghai-1SJKKBCaSSA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-10 09:15",
-        "summary": "Polish entrepreneurs seek export opportunities in Shanghai",
+        "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/11/ARTIH7SXesizkIyGq4S9rHmR261211.shtml",
+        "published": "2026-12-11 10:25",
+        "summary": "击鼓催征，奋楫扬帆。 12月9日至10日在北京举行的中央经济工作会议，谋发展大局、绘奋进蓝图、定大政方针，发出了以实际行动迎接党的二十一大胜利召开的号令。 习近平总书记出席会议并发表重要讲话，深入总结2026年经济工作，科学分析当前经济形势",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Chinese legislator calls for compassion amid humanitarian crises",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-10/Chinese-legislator-calls-for-compassion-amid-humanitarian-crises-1SKFeqohVHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-10 09:06",
-        "summary": "He Wei, vice chairman of the National People's Congress Standing Committee of China, attended the High-Level Conference ",
+        "title": "受超强厄尔尼诺影响，今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34677564",
+        "published": "2026-12-11 19:38",
+        "summary": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。 会商指出，受超强厄尔尼诺",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
-        "published": "2026-12-10 18:00",
-        "summary": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
+        "published": "2026-12-11 19:23",
+        "summary": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+        "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
         "source": "SCMP",
-        "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
-        "published": "2026-12-10 18:42",
-        "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public ",
+        "link": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
+        "published": "2026-12-11 19:22",
+        "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads f",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "US Senate fails to advance funding bill as government shutdown looms",
-        "source": "RT",
-        "link": "https://rt-english.com/news/649898-senate-fails-stopgap-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-10 09:12",
-        "summary": "The US Senate has failed to advance a government funding package amid disagreements over military spending and restricti",
-        "ai": false
-      },
-      {
-        "rank": 3,
-        "title": "AI heralds 'new age' in warfare, Macron tells France's top military brass",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/france/20261210-live-macron-to-give-strategic-address-marking-anniversary-of-french-military-academy",
-        "published": "2026-12-10 17:22",
-        "summary": "Growing use of artificial intelligence (AI) heralds a new age of warfare that will transform how conflicts are waged, Fr",
+        "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+        "published": "2026-12-11 14:16",
+        "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s d",
         "ai": true
       },
       {
+        "rank": 3,
+        "title": "Lapid becomes Israel’s foreign minister, Liberman takes post of defense minister",
+        "source": "TASS",
+        "link": "https://tass.com/world/2233339",
+        "published": "2026-12-11 07:50",
+        "summary": "The new government was formed following the parliamentary elections held in Israel at the end of October",
+        "ai": false
+      },
+      {
         "rank": 4,
-        "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
-        "published": "2026-12-10 13:38",
-        "summary": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the ",
+        "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+        "published": "2026-12-11 06:15",
+        "summary": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud pr",
         "ai": true
       },
       {
         "rank": 5,
-        "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
-        "published": "2026-12-10 09:31",
-        "summary": "Israel will get a new prime minister on Thursday if parliament votes to approve opposition leader Gadi Eisenkot’s govern",
-        "ai": false
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-11 19:15",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuel",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 6,
-      "min": 2,
-      "max": 8,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 7,
+      "min": 3,
+      "max": 9,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 7,
-      "min": 1,
-      "max": 8,
+      "current": 8,
+      "min": 6,
+      "max": 11,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 16,
+      "current": 14,
       "min": 12,
-      "max": 18,
-      "condition": "多云",
-      "icon": "⛅"
+      "max": 16,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     },
     {
       "city": "定西市安定区",
-      "current": -5,
+      "current": -2,
       "min": -6,
-      "max": -1,
+      "max": 1,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": 6,
-      "min": -1,
-      "max": 9,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 8,
+      "min": 5,
+      "max": 12,
+      "condition": "多云",
+      "icon": "⛅"
     }
   ]
 }

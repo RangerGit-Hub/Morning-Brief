@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11 19:53",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 20:06",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Prenez soin de vous et savourez les petits bonheurs.",
-    "language": "Français",
-    "words": 11
+    "text": "早安！愿平凡的一天也有闪亮时刻。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "上海市委常委会扩大会议传达中央经济工作会议精神",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34677480",
-        "published": "2026-12-11 19:30",
-        "summary": "上海市委常委会今天（12月11日）下午举行扩大会议，传达中央经济工作会议精神。市委书记张国清主持会议并强调， 要深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，用党中央对国内外经济形势的科学判断统一思想，深刻领会党中央对明年工作",
+        "title": "广珠（澳）高铁鹤洲至横琴段正式开工 加速澳门接入全国高铁网络",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/12/ARTI4haqz01t4jqreX4rz5iW261212.shtml",
+        "published": "2026-12-12 13:33",
+        "summary": "12月12日，广珠（澳）高铁鹤洲至横琴段项目在横琴粤澳深度合作区正式开工。作为国家高铁主通道的重要组成部分，该项目将补齐珠江西岸轨道交通短板，加速澳门接入全国高铁网络，为琴澳一体化高质量发展注入新动能。 据了解，广珠（澳）高铁是国家“八纵八",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "时政新闻眼丨明年经济工作怎么干？这场会议划出重点",
+        "title": "时政微观察丨从良好开局看中国经济的韧性与活力",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/11/ARTI23zKavTs3i3H40LoFfnj261211.shtml",
-        "published": "2026-12-11 08:27",
-        "summary": "12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。 年终岁末，这场会议既是对一年奋斗的回望，更是对新一年征程的谋划。面对发展环境的新变化，处",
+        "link": "https://news.cctv.com/2026/12/12/ARTIDs7MBdDTwbwuyJwp9VIR261212.shtml",
+        "published": "2026-12-12 09:03",
+        "summary": "2026年，“十五五”宏图起笔，中国经济航船驶入基本实现社会主义现代化夯实基础、全面发力的关键时期。 面对复杂严峻的国内外环境，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，我国经济稳健前行，动能向新、结构向优态势更",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/11/ARTIH7SXesizkIyGq4S9rHmR261211.shtml",
-        "published": "2026-12-11 10:25",
-        "summary": "击鼓催征，奋楫扬帆。 12月9日至10日在北京举行的中央经济工作会议，谋发展大局、绘奋进蓝图、定大政方针，发出了以实际行动迎接党的二十一大胜利召开的号令。 习近平总书记出席会议并发表重要讲话，深入总结2026年经济工作，科学分析当前经济形势",
+        "title": "量子科技和产业成果在合肥展出 应用场景加速拓展",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/tp/2026/12-12/10747514.shtml",
+        "published": "2026-12-12 19:30",
+        "summary": "12月12日，2026量子科技和产业大会在安徽省合肥市举行。现场集中展出量子通信、量子计算、量子精密测量等领域的前沿科技成果和应用。图为量子科技在交通装备领域的应用。中新社记者 张俊 摄 12月12日，2026量子科技和产业大会在安徽省合肥",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "受超强厄尔尼诺影响，今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34677564",
-        "published": "2026-12-11 19:38",
-        "summary": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。 会商指出，受超强厄尔尼诺",
+        "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-12/10747525.shtml",
+        "published": "2026-12-12 19:18",
+        "summary": "今年的中央经济工作会议提出要加力稳就业、稳企业、稳市场、稳预期，强化就业优先政策。明年的稳就业如何加力？",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "今冬我国寒潮、暴雪、冰冻等极端天气可能多发强发 最新研判",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-11/10747116.shtml",
-        "published": "2026-12-11 19:23",
-        "summary": "12月11日，国家防灾减灾救灾委员会办公室、应急管理部组织交通运输部、中国气象局、国家能源局等部门及安徽、河南、湖北等14个重点省份专题会商，研判近期寒潮和大范围雨雪冰冻天气形势，部署低温雨雪冰冻灾害防范应对工作。",
+        "title": "国家医保局：医疗机构医疗服务收入占比持续提升",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UOnmT2CgKG",
+        "published": "2026-12-12 17:39",
+        "summary": "记者从今天（12日）召开的2026年全国医疗保障工作会议上获悉，近年来，我国持续优化调整医疗服务价格，全国医疗服务价格持续合理增长，医疗机构医疗服务收入占比持续提升。手术、护理、康复、中医、儿科、老年科等技术劳务为主的项目价格涨幅明显，检查",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Hong Kong IPOs set to remain steady in 2027 as investors explore beyond AI sector: UBS",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/business/markets/article/3377775/hong-kong-ipos-set-remain-steady-2027-investors-explore-beyond-ai-sector-ubs",
-        "published": "2026-12-11 19:22",
-        "summary": "Hong Kong’s initial public offering (IPO) issuers should get more opportunities next year as investor interest spreads f",
+        "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+        "published": "2026-12-12 20:00",
+        "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain evasive Nvidia’s C",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-        "published": "2026-12-11 14:16",
-        "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s d",
-        "ai": true
+        "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+        "published": "2026-12-12 02:59",
+        "summary": "US Trade Representative Jamieson Greer on Thursday accused China and American allies of distorting global trade while de",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "Lapid becomes Israel’s foreign minister, Liberman takes post of defense minister",
-        "source": "TASS",
-        "link": "https://tass.com/world/2233339",
-        "published": "2026-12-11 07:50",
-        "summary": "The new government was formed following the parliamentary elections held in Israel at the end of October",
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-12 11:54",
+        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-        "published": "2026-12-11 06:15",
-        "summary": "Nvidia chief Jensen Huang pledged on Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud pr",
-        "ai": true
+        "title": "US Senate passes bill to keep government open, sends it to Trump",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+        "published": "2026-12-12 10:49",
+        "summary": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight ",
+        "ai": false
       },
       {
         "rank": 5,
-        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-11 19:15",
-        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuel",
-        "ai": true
+        "title": "Israel’s new defense chief sets out military priorities",
+        "source": "RT",
+        "link": "https://rt-english.com/news/650043-israel-new-military-agenda-liberman/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-12 05:02",
+        "summary": "Israel’s new defense minister has announced plans to expand the armed forces and reinstate measures to curb settler viol",
+        "ai": false
       }
     ]
   },
@@ -107,42 +107,42 @@
     {
       "city": "南京",
       "current": 7,
-      "min": 3,
-      "max": 9,
-      "condition": "阴",
-      "icon": "☁️"
+      "min": 4,
+      "max": 10,
+      "condition": "毛毛雨",
+      "icon": "🌧️"
     },
     {
       "city": "武汉",
-      "current": 8,
-      "min": 6,
-      "max": 11,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 6,
+      "min": 5,
+      "max": 7,
+      "condition": "小雨",
+      "icon": "🌧️"
     },
     {
       "city": "南宁",
-      "current": 14,
-      "min": 12,
-      "max": 16,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 15,
+      "min": 13,
+      "max": 17,
+      "condition": "多云",
+      "icon": "⛅"
     },
     {
       "city": "定西市安定区",
       "current": -2,
-      "min": -6,
-      "max": 1,
+      "min": -3,
+      "max": 0,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": 8,
-      "min": 5,
-      "max": 12,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 4,
+      "min": 3,
+      "max": 7,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
     }
   ]
 }

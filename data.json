@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13 17:53",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14 18:26",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Good morning! Let small progress become a beautiful day.",
-    "language": "English",
-    "words": 9
+    "text": "Le jour se lève : avancez avec confiance et douceur.",
+    "language": "Français",
+    "words": 10
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-13/10747887.shtml",
-        "published": "2026-12-13 17:41",
-        "summary": "中新网杭州12月13日电(曹丹)2026中国设计智造大奖(Design Intelligence Award，下称“DIA”)颁奖典礼12月12日晚在中国美术学院举行，仙工具身智能开放平台摘得年度全场大奖。为期两天的活动中，2026DIA总",
+        "title": "不断提升新时代全民国防教育的科学化、制度化、规范化水平——中央宣传部、中央军委国防动员部负责人就《新时代全民国防教育大纲》答记者问",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/14/ARTIuexdO9rPHprroR4zMDRn261214.shtml",
+        "published": "2026-12-14 12:54",
+        "summary": "新华社北京12月14日电 近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》（以下简称《大纲》），中央宣传部、中央军委国防动员部负责人就《大纲》有关情况，回答了记者的提问。 问：请介绍一下修订《大纲》的背景和意义。 ",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "“脑机接口启源计划”等启动 构建全链条人才培养与科创孵化生态",
+        "title": "应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/jk/2026/12-13/10747888.shtml",
-        "published": "2026-12-13 17:48",
-        "summary": "中新网上海12月13日电 (记者 陈静)脑机接口科创先锋论坛12日在复旦大学举办。复旦大学类脑智能科学与技术研究院王守岩教授启动“脑机接口启源计划”，并启用神经科技启源实验室。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748454.shtml",
+        "published": "2026-12-14 18:22",
+        "summary": "中新网12月14日电 据国家应急管理部网站消息，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。地震发生后，应急管理部迅速调派中国安能、中国中铁、中国铁建等中央企业工程救援力量80人及社会应急力量21人赴震区全",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "High-tech and AI feature in counter-UAS demo in Zhuhai",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-12/High-tech-and-AI-feature-in-counter-UAS-demo-in-Zhuhai-1SOJ3arp5sY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-12 18:39",
-        "summary": "High-tech and AI feature in counter-UAS demo in Zhuhai",
+        "title": "中共中央宣传部、中央军委国防动员部印发《新时代全民国防教育大纲》",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/14/ARTI5DDzPLZhcYiILVJ8PwKd261214.shtml",
+        "published": "2026-12-14 12:35",
+        "summary": "新华社北京12月14日电 近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》（以下简称《大纲》）。 《大纲》指出，全民国防教育是建设和巩固国防的基础，是社会主义精神文明建设的重要内容。要坚持以习近平新时代中国特色社会",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Xi Jinping leaves for G20 summit in US",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-13/Xi-Jinping-leaves-for-G20-summit-in-US-1SPQrraohDa/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-13 10:41",
-        "summary": "Xi Jinping leaves for G20 summit in US",
+        "title": "中国建设银行广东省分行副行长麦文盛接受审查调查",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748447.shtml",
+        "published": "2026-12-14 18:12",
+        "summary": "中新网12月14日电 据中央纪委国家监委驻中国建设银行纪检监察组、浙江省纪委监委消息：中国建设银行广东省分行党委副书记、副行长麦文盛涉嫌严重违纪违法，主动投案，目前正接受中央纪委国家监委驻中国建设银行纪检监察组纪律审查和浙江省监察委员会监察",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "从战机轰鸣到军礼致敬：感受中国航展30年的力量与温情",
-        "source": "中国新闻网",
-        "link": "http://www.chinanews.com.cn/gj/shipin/2026/12-13/news1077714.shtml",
-        "published": "2026-12-13 16:54",
-        "summary": "12月7日至13日，第十六届中国国际航空航天博览会在广东珠海举行。今年恰逢中国航展创办30周年，来自世界各地的嘉宾齐聚一堂，共同见证中国航空航天事业的发展成果。",
+        "title": "今年前11个月我国人民币贷款增加11.64万亿元",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UQRTwanU3x",
+        "published": "2026-12-14 17:05",
+        "summary": "2026年11月金融统计数据报告 一、社会融资规模存量同比增长7% 初步统计，2026年11月末社会融资规模存量为470.67万亿元，同比增长7%。其中，对实体经济发放的人民币贷款余额279.39万亿元，同比增长4.5%；对实体经济发放的外",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Hong Kong weighs move to post-quantum cryptography amid AI cyberthreat",
+        "title": "Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/society/article/3377884/hong-kong-weighs-move-post-quantum-cryptography-amid-ai-cyberthreat",
-        "published": "2026-12-13 16:08",
-        "summary": "The Hong Kong government has told its bureaus and departments to list their encrypted assets and started preparing to ad",
+        "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
+        "published": "2026-12-14 17:12",
+        "summary": "Hong Kong is turning to AI to screen the genes of people who hope to have children but face a high risk of passing on hi",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-        "published": "2026-12-13 11:46",
-        "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Antho",
+        "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+        "published": "2026-12-14 08:49",
+        "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World le",
         "ai": true
       },
       {
         "rank": 3,
-        "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
-        "published": "2026-12-13 09:53",
-        "summary": "Canada and India have announced a major trade deal as both countries seek closer economic ties while trade negotiations ",
+        "title": "Saudi defense minister to urge Trump to deescalate tensions with Iran — media",
+        "source": "TASS",
+        "link": "https://tass.com/world/2234307",
+        "published": "2026-12-14 01:45",
+        "summary": "The US president will meet in Florida later in the day Saudi Arabia's Defense Minister Prince Khalid Bin Salman al Saud",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Senate passes funding bill to avert US government shutdown",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-13 02:35",
-        "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+        "title": "Why US-built parts put Dutch chip gear giant ASML in Washington’s crosshairs over China",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3377992/why-us-built-parts-put-dutch-chip-gear-giant-asml-washingtons-crosshairs-over-china",
+        "published": "2026-12-14 16:30",
+        "summary": "Dutch Prime Minister Rob Jetten has said he would press US President Donald Trump at the G20 summit in Miami this week t",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Xi leaves for Miami G20 summit, while Trump says Putin will join via Zoom",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/us/article/3377869/xi-leaves-miami-g20-summit-while-trump-says-putin-will-join-zoom",
-        "published": "2026-12-13 12:49",
-        "summary": "Chinese President Xi Jinping left Beijing on Sunday for Miami, where he will take part in the G20 summit. Xi’s entourage",
+        "title": "Serbia steps up security measures at all defense plants, military facilities",
+        "source": "TASS",
+        "link": "https://tass.com/world/2234299",
+        "published": "2026-12-14 00:23",
+        "summary": "The situation is stable, Aleksandar Cupic, speaker of the Serbian parliament and acting president, said",
         "ai": false
       }
     ]
@@ -106,40 +106,40 @@
   "weather": [
     {
       "city": "南京",
-      "current": 6,
-      "min": 5,
-      "max": 9,
-      "condition": "毛毛雨",
-      "icon": "🌧️"
+      "current": 2,
+      "min": 1,
+      "max": 4,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 4,
-      "min": 3,
-      "max": 5,
+      "current": 3,
+      "min": 2,
+      "max": 4,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 16,
-      "min": 14,
-      "max": 17,
+      "current": 14,
+      "min": 12,
+      "max": 16,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -3,
-      "min": -4,
-      "max": -2,
+      "current": -6,
+      "min": -7,
+      "max": -4,
       "condition": "小雪",
       "icon": "🌨️"
     },
     {
       "city": "孝感市应城市",
-      "current": 3,
-      "min": 2,
+      "current": 2,
+      "min": 1,
       "max": 4,
       "condition": "阴",
       "icon": "☁️"

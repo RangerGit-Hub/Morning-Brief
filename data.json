@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-14",
-  "updated_at": "2026-12-14 18:26",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16 00:23",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Le jour se lève : avancez avec confiance et douceur.",
-    "language": "Français",
-    "words": 10
+    "text": "May your coffee be warm and your choices be wise today.",
+    "language": "English",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "不断提升新时代全民国防教育的科学化、制度化、规范化水平——中央宣传部、中央军委国防动员部负责人就《新时代全民国防教育大纲》答记者问",
+        "title": "工、农、中、建、交、邮储 六大行集体发声→",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/14/ARTIuexdO9rPHprroR4zMDRn261214.shtml",
-        "published": "2026-12-14 12:54",
-        "summary": "新华社北京12月14日电 近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》（以下简称《大纲》），中央宣传部、中央军委国防动员部负责人就《大纲》有关情况，回答了记者的提问。 问：请介绍一下修订《大纲》的背景和意义。 ",
+        "link": "https://jingji.cctv.com/2026/12/15/ARTIBk738YZqoq6Kknpw37xJ261215.shtml",
+        "published": "2026-12-15 21:29",
+        "summary": "近日， 中国工商银行、中国农业银行、中国银行、中国建设银行、交通银行、中国邮政储蓄银行 召开会议，传达学习中央经济工作会议精神，按照全国金融系统工作会议要求，研究部署贯彻落实举措。 工商银行：当好服务实体经济的主力军 以领军银行姿态做好金融",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "应急管理部调派中央企业工程救援力量 驰援甘肃会宁地震抢险救援",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748454.shtml",
-        "published": "2026-12-14 18:22",
-        "summary": "中新网12月14日电 据国家应急管理部网站消息，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。地震发生后，应急管理部迅速调派中国安能、中国中铁、中国铁建等中央企业工程救援力量80人及社会应急力量21人赴震区全",
+        "title": "重构育人逻辑推进未来学校建设",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
+        "published": "2026-12-15 13:25",
+        "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "中共中央宣传部、中央军委国防动员部印发《新时代全民国防教育大纲》",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/14/ARTI5DDzPLZhcYiILVJ8PwKd261214.shtml",
-        "published": "2026-12-14 12:35",
-        "summary": "新华社北京12月14日电 近日，中共中央宣传部、中央军委国防动员部联合印发《新时代全民国防教育大纲》（以下简称《大纲》）。 《大纲》指出，全民国防教育是建设和巩固国防的基础，是社会主义精神文明建设的重要内容。要坚持以习近平新时代中国特色社会",
+        "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
+        "published": "2026-12-15 22:36",
+        "summary": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "中国建设银行广东省分行副行长麦文盛接受审查调查",
+        "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-14/10748447.shtml",
-        "published": "2026-12-14 18:12",
-        "summary": "中新网12月14日电 据中央纪委国家监委驻中国建设银行纪检监察组、浙江省纪委监委消息：中国建设银行广东省分行党委副书记、副行长麦文盛涉嫌严重违纪违法，主动投案，目前正接受中央纪委国家监委驻中国建设银行纪检监察组纪律审查和浙江省监察委员会监察",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml",
+        "published": "2026-12-15 22:33",
+        "summary": "中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，国际媒体对此高度",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "今年前11个月我国人民币贷款增加11.64万亿元",
+        "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
         "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UQRTwanU3x",
-        "published": "2026-12-14 17:05",
-        "summary": "2026年11月金融统计数据报告 一、社会融资规模存量同比增长7% 初步统计，2026年11月末社会融资规模存量为470.67万亿元，同比增长7%。其中，对实体经济发放的人民币贷款余额279.39万亿元，同比增长4.5%；对实体经济发放的外",
+        "link": "https://china.huanqiu.com/article/4UROn8RoLCc",
+        "published": "2026-12-15 20:45",
+        "summary": "日前召开的中央经济工作会议在部署加强民生保障和促进共同富裕时，提出一个值得关注的表述：“坚持技术惠民、科技向善，维护社会公平，提高劳动报酬和居民收入‘两个比重’。” 为什么在部署民生工作时专门谈到科技？“技术惠民、科技向善”八个字，又有怎样",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Hong Kong turns to AI to speed up genetic testing for high-risk prospective parents",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378005/hong-kong-turns-ai-speed-genetic-testing-high-risk-prospective-parents",
-        "published": "2026-12-14 17:12",
-        "summary": "Hong Kong is turning to AI to screen the genes of people who hope to have children but face a high risk of passing on hi",
+        "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+        "published": "2026-12-16 00:00",
+        "summary": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisio",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-        "published": "2026-12-14 08:49",
-        "summary": "Tech CEOs seek to reassure global powers ahead of Miami summit, amid concern over AI-supercharged cyber-attacks World le",
+        "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+        "published": "2026-12-15 16:09",
+        "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum",
         "ai": true
       },
       {
         "rank": 3,
-        "title": "Saudi defense minister to urge Trump to deescalate tensions with Iran — media",
-        "source": "TASS",
-        "link": "https://tass.com/world/2234307",
-        "published": "2026-12-14 01:45",
-        "summary": "The US president will meet in Florida later in the day Saudi Arabia's Defense Minister Prince Khalid Bin Salman al Saud",
-        "ai": false
+        "title": "Pope Leo decries dangers of AI warfare, outer space militarisation",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation",
+        "published": "2026-12-15 20:55",
+        "summary": "Pope Leo warned on Tuesday of the risks posed by the military use of artificial intelligence, particularly when it comes",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "Why US-built parts put Dutch chip gear giant ASML in Washington’s crosshairs over China",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-war/article/3377992/why-us-built-parts-put-dutch-chip-gear-giant-asml-washingtons-crosshairs-over-china",
-        "published": "2026-12-14 16:30",
-        "summary": "Dutch Prime Minister Rob Jetten has said he would press US President Donald Trump at the G20 summit in Miami this week t",
+        "title": "Special military op gives major boost to innovation — Russian deputy defense minister",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2235349",
+        "published": "2026-12-15 20:01",
+        "summary": "Vasily Osmakov specified that the standard tactical medical kit had been updated five times during the special military ",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Serbia steps up security measures at all defense plants, military facilities",
-        "source": "TASS",
-        "link": "https://tass.com/world/2234299",
-        "published": "2026-12-14 00:23",
-        "summary": "The situation is stable, Aleksandar Cupic, speaker of the Serbian parliament and acting president, said",
+        "title": "Mexican president’s frugal G20 travel wins praise on Chinese social media",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378189/mexican-presidents-frugal-g20-travel-wins-praise-chinese-social-media",
+        "published": "2026-12-15 19:30",
+        "summary": "Mexican President Claudia Sheinbaum’s economy-class journey from Mexico City to Miami for the Group of 20 (G20) summit h",
         "ai": false
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": 2,
-      "min": 1,
-      "max": 4,
+      "current": 1,
+      "min": 0,
+      "max": 3,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 3,
-      "min": 2,
-      "max": 4,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "南宁",
-      "current": 14,
-      "min": 12,
-      "max": 16,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "定西市安定区",
-      "current": -6,
-      "min": -7,
-      "max": -4,
-      "condition": "小雪",
+      "current": -1,
+      "min": -4,
+      "max": 0,
+      "condition": "中雪",
       "icon": "🌨️"
     },
     {
+      "city": "南宁",
+      "current": 11,
+      "min": 9,
+      "max": 11,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -10,
+      "min": -15,
+      "max": -2,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
       "city": "孝感市应城市",
-      "current": 2,
-      "min": 1,
-      "max": 4,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": -2,
+      "min": -5,
+      "max": 1,
+      "condition": "小雪",
+      "icon": "🌨️"
     }
   ]
 }

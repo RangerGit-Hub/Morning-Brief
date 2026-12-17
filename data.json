@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16 00:23",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17 10:58",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "May your coffee be warm and your choices be wise today.",
-    "language": "English",
+    "text": "Bonjour ! Que vos idées soient claires et votre cœur léger.",
+    "language": "Français",
     "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "工、农、中、建、交、邮储 六大行集体发声→",
-        "source": "央视网-新闻",
-        "link": "https://jingji.cctv.com/2026/12/15/ARTIBk738YZqoq6Kknpw37xJ261215.shtml",
-        "published": "2026-12-15 21:29",
-        "summary": "近日， 中国工商银行、中国农业银行、中国银行、中国建设银行、交通银行、中国邮政储蓄银行 召开会议，传达学习中央经济工作会议精神，按照全国金融系统工作会议要求，研究部署贯彻落实举措。 工商银行：当好服务实体经济的主力军 以领军银行姿态做好金融",
+        "title": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml",
+        "published": "2026-12-17 10:24",
+        "summary": "刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "重构育人逻辑推进未来学校建设",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/15/ARTIbOQNUeTOkZs5lXScuatq261215.shtml",
-        "published": "2026-12-15 13:25",
-        "summary": "重庆市铜梁区第一实验小学学生利用平板电脑自主设计作品方案。学校供图 当前，教育强国建设进入加快推进的关键阶段，中共中央、国务院印发的《教育强国建设规划纲要（2024—2035年）》明确提出“促进人工智能助力教育变革”。在这一背景下，“未来学",
+        "title": "新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml",
+        "published": "2026-12-17 10:52",
+        "summary": "占新疆总面积近三分之二的南疆，高山环抱盆地、大漠绿洲相邻。党的十八大以来，在习近平总书记关于南疆工作的重要指示精神指引下，新疆聚焦“牵一发而动全身”的重点领域，持续夯实南疆发展根基，公路、铁路、机场、电力、生态环环联动、互为支撑，推动南疆迈",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "HAIC2026在京举行 展示光合AI计算全栈解决方案",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml",
-        "published": "2026-12-15 22:36",
-        "summary": "中新网北京12月15日电 (记者 刘亮)15日，由国家先进计算产业创新中心指导的光合组织2026人工智能创新大会(HAIC2026)在北京国家会议中心举行。大会重点展示光合AI计算全栈解决方案及生态伙伴创新成果。",
+        "title": "中越金融与货币合作工作组第七次会议召开",
+        "source": "人民银行",
+        "link": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html",
+        "published": "2026-12-16 15:49",
+        "summary": "2026年12月15日，中越金融与货币合作工作组第七次会议在北京召开。中国人民银行副行长宣昌能与越南国家银行副行长范进勇共同主持会议。双方就中越两国近期宏观经济金融形势与货币政策、双边本币合作、跨境支付合作等双方共同关心的议题进行了交流。",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "外媒关注习近平G20峰会重要讲话：中国主张助力全球经济发展 为世界注入稳定性",
+        "title": "封关一年，海南热度持续攀升",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml",
-        "published": "2026-12-15 22:33",
-        "summary": "中新网12月15日电 当地时间12月14日上午，中国国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，国际媒体对此高度",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml",
+        "published": "2026-12-17 10:49",
+        "summary": "中新网海口12月17日电 (记者 张茜翼)在海口从事国际贸易业务的斯洛伐克客商雅恩·克里克思(Jan Kerekes)眼里，海南是“境外投资商、生产商的试验场”：进口商品享受免税，先在这里试市场反响，销路不错再拓展到中国内地。",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "“技术惠民、科技向善”，标注创新大国的民生温度",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UROn8RoLCc",
-        "published": "2026-12-15 20:45",
-        "summary": "日前召开的中央经济工作会议在部署加强民生保障和促进共同富裕时，提出一个值得关注的表述：“坚持技术惠民、科技向善，维护社会公平，提高劳动报酬和居民收入‘两个比重’。” 为什么在部署民生工作时专门谈到科技？“技术惠民、科技向善”八个字，又有怎样",
+        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml",
+        "published": "2026-12-17 10:49",
+        "summary": "15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行了两场宣讲，并现场交流互动。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
-        "published": "2026-12-16 00:00",
-        "summary": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisio",
+        "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
+        "published": "2026-12-17 08:27",
+        "summary": "Beijing is not ready to discuss frontier AI governance because it has not yet made up its mind on key aspects of the fas",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
-        "published": "2026-12-15 16:09",
-        "summary": "Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum",
-        "ai": true
+        "title": "Energy crisis led to record-high trade deficit in EU — statistics",
+        "source": "TASS",
+        "link": "https://tass.com/economy/2236391",
+        "published": "2026-12-16 23:37",
+        "summary": "While the EU's energy trade deficit stood at 20.7 bln euro in October last year, it rose to 45 bln euro in October 2026",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "Pope Leo decries dangers of AI warfare, outer space militarisation",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation",
-        "published": "2026-12-15 20:55",
-        "summary": "Pope Leo warned on Tuesday of the risks posed by the military use of artificial intelligence, particularly when it comes",
-        "ai": true
+        "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+        "published": "2026-12-16 14:02",
+        "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic",
+        "ai": false
       },
       {
         "rank": 4,
-        "title": "Special military op gives major boost to innovation — Russian deputy defense minister",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2235349",
-        "published": "2026-12-15 20:01",
-        "summary": "Vasily Osmakov specified that the standard tactical medical kit had been updated five times during the special military ",
+        "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+        "published": "2026-12-17 10:43",
+        "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Pa",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Mexican president’s frugal G20 travel wins praise on Chinese social media",
+        "title": "US Senate passes Chinese car ban until at least 2042",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378189/mexican-presidents-frugal-g20-travel-wins-praise-chinese-social-media",
-        "published": "2026-12-15 19:30",
-        "summary": "Mexican President Claudia Sheinbaum’s economy-class journey from Mexico City to Miami for the Group of 20 (G20) summit h",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+        "published": "2026-12-17 07:32",
+        "summary": "Hours after Chinese President Xi Jinping left the United States and a long dinner with President Donald Trump, the ⁠US S",
         "ai": false
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": 1,
-      "min": 0,
-      "max": 3,
+      "current": 3,
+      "min": -2,
+      "max": 5,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
+      "city": "武汉",
+      "current": 0,
+      "min": -3,
+      "max": 1,
       "condition": "阴",
       "icon": "☁️"
     },
     {
-      "city": "武汉",
-      "current": -1,
-      "min": -4,
-      "max": 0,
-      "condition": "中雪",
-      "icon": "🌨️"
-    },
-    {
       "city": "南宁",
-      "current": 11,
-      "min": 9,
-      "max": 11,
+      "current": 10,
+      "min": 8,
+      "max": 13,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "定西市安定区",
-      "current": -10,
-      "min": -15,
-      "max": -2,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": -8,
+      "min": -10,
+      "max": -6,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": -2,
-      "min": -5,
-      "max": 1,
-      "condition": "小雪",
-      "icon": "🌨️"
+      "current": -5,
+      "min": -7,
+      "max": 0,
+      "condition": "雾",
+      "icon": "🌫️"
     }
   ]
 }

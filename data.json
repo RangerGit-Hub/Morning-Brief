@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17 10:58",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 09:55",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Que vos idées soient claires et votre cœur léger.",
-    "language": "Français",
-    "words": 11
+    "text": "早安！保持热爱，奔赴今天的美好。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+        "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml",
-        "published": "2026-12-17 10:24",
-        "summary": "刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
+        "published": "2026-12-18 09:45",
+        "summary": "中新网12月18日电 据工信部网站消息，12月18日，工业和信息化部、中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局、国家数据局九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局",
+        "title": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml",
-        "published": "2026-12-17 10:52",
-        "summary": "占新疆总面积近三分之二的南疆，高山环抱盆地、大漠绿洲相邻。党的十八大以来，在习近平总书记关于南疆工作的重要指示精神指引下，新疆聚焦“牵一发而动全身”的重点领域，持续夯实南疆发展根基，公路、铁路、机场、电力、生态环环联动、互为支撑，推动南疆迈",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750778.shtml",
+        "published": "2026-12-18 09:12",
+        "summary": "中新网12月18日电 据中央气象台网站消息，昨天(17日)，全国大部地区雨雪强度不大，降雪主要出现在甘肃、宁夏、陕西、东北地区东部及长江中下游沿江一带，安徽南部、湖北东部、湖南南部、江西、广东北部等地出现大雨，局地暴雨。",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "中越金融与货币合作工作组第七次会议召开",
-        "source": "人民银行",
-        "link": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026121614334152205/index.html",
-        "published": "2026-12-16 15:49",
-        "summary": "2026年12月15日，中越金融与货币合作工作组第七次会议在北京召开。中国人民银行副行长宣昌能与越南国家银行副行长范进勇共同主持会议。双方就中越两国近期宏观经济金融形势与货币政策、双边本币合作、跨境支付合作等双方共同关心的议题进行了交流。",
+        "title": "两部门组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/17/ARTI9Wtx8Mbb1EYYN3rCUD0v261217.shtml",
+        "published": "2026-12-17 22:18",
+        "summary": "央视网消息： 据应急管理部网站消息，12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。 ",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "封关一年，海南热度持续攀升",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml",
-        "published": "2026-12-17 10:49",
-        "summary": "中新网海口12月17日电 (记者 张茜翼)在海口从事国际贸易业务的斯洛伐克客商雅恩·克里克思(Jan Kerekes)眼里，海南是“境外投资商、生产商的试验场”：进口商品享受免税，先在这里试市场反响，销路不错再拓展到中国内地。",
+        "title": "北京、上海考研规定考生须摘眼镜检查",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/17/ARTIE3gHl7bQfpYACbKAL4r4261217.shtml",
+        "published": "2026-12-17 14:38",
+        "summary": "2027年全国硕士研究生招生考试（初试）将于12月19日至20日进行。北京、上海两地教育考试院均规定，考生进入考场时须摘眼镜检查。 据北京教育考试院17日消息，进入考点后，考生须将手机、智能眼镜、智能手表（手环）等非考试用品存放在考点指定区",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml",
-        "published": "2026-12-17 10:49",
-        "summary": "15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行了两场宣讲，并现场交流互动。",
+        "title": "视频丨一个千亿级“冷”市场，来了",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UTTSUODNQ7",
+        "published": "2026-12-18 08:46",
+        "summary": "近年来，冰雪消费持续升温，冰雪装备制造也乘势而上。 2025年我国冰雪装备市场规模达846.6亿元，同比增长34.79%，2026年有望突破千亿元。 从“夏季赶单”到“全年满产” 浙江冰雪装备热销海内外 浙江是滑雪杖、雪盔、雪镜等冰雪运动装",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
+        "title": "Wars, debt, inflation, the AI bubble. It could all come to a head in 2027",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
-        "published": "2026-12-17 08:27",
-        "summary": "Beijing is not ready to discuss frontier AI governance because it has not yet made up its mind on key aspects of the fas",
+        "link": "https://www.scmp.com/opinion/world-opinion/article/3378325/wars-debt-inflation-ai-bubble-it-could-all-come-head-2027",
+        "published": "2026-12-18 09:30",
+        "summary": "2027 is increasingly looking like the year in which the wars in Iran and Ukraine, the artificial intelligence (AI) bubbl",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Energy crisis led to record-high trade deficit in EU — statistics",
-        "source": "TASS",
-        "link": "https://tass.com/economy/2236391",
-        "published": "2026-12-16 23:37",
-        "summary": "While the EU's energy trade deficit stood at 20.7 bln euro in October last year, it rose to 45 bln euro in October 2026",
-        "ai": false
+        "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
+        "source": "Sky News",
+        "link": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
+        "published": "2026-12-18 03:42",
+        "summary": "Cyber attacks could temporarily cut off cities as artificial intelligence threats grow, Canadian Prime Minister Mark Car",
+        "ai": true
       },
       {
         "rank": 3,
-        "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-        "published": "2026-12-16 14:02",
-        "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic",
-        "ai": false
+        "title": "Over 2,500 Russian servicemen use AI built on domestic platform — Defense Minister",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2237341",
+        "published": "2026-12-18 01:09",
+        "summary": "The technology makes it possible to speed up the creation and processing of official documents several times over, Andre",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-        "published": "2026-12-17 10:43",
-        "summary": "With Woolworths online shopping down until 2027 after cyber-attacks, follow the latest news about data breaches today Pa",
+        "title": "Nuclear weapons remain primary defense against aggression toward Russia — Belousov",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2237221",
+        "published": "2026-12-17 23:41",
+        "summary": "The defense minister highlighted that Russia places special emphasis on maintaining their high level of combat readiness",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "US Senate passes Chinese car ban until at least 2042",
+        "title": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
-        "published": "2026-12-17 07:32",
-        "summary": "Hours after Chinese President Xi Jinping left the United States and a long dinner with President Donald Trump, the ⁠US S",
-        "ai": false
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378455/ai-chips-xi-trump-rapport-impact-g20-summit-miami",
+        "published": "2026-12-17 20:45",
+        "summary": "Catch up on the SCMP’s reporting on the 2026 G20 summit in Miami and its potential implications. If you would like to se",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 3,
-      "min": -2,
-      "max": 5,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 2,
+      "min": 2,
+      "max": 4,
+      "condition": "中雪",
+      "icon": "🌨️"
     },
     {
       "city": "武汉",
-      "current": 0,
-      "min": -3,
-      "max": 1,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "南宁",
-      "current": 10,
-      "min": 8,
-      "max": 13,
+      "current": 2,
+      "min": 1,
+      "max": 3,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
-      "city": "定西市安定区",
-      "current": -8,
-      "min": -10,
-      "max": -6,
+      "city": "南宁",
+      "current": 12,
+      "min": 10,
+      "max": 15,
       "condition": "阴",
       "icon": "☁️"
     },
     {
+      "city": "定西市安定区",
+      "current": -11,
+      "min": -16,
+      "max": -9,
+      "condition": "小雪",
+      "icon": "🌨️"
+    },
+    {
       "city": "孝感市应城市",
-      "current": -5,
-      "min": -7,
-      "max": 0,
-      "condition": "雾",
-      "icon": "🌫️"
+      "current": 2,
+      "min": 0,
+      "max": 2,
+      "condition": "阴",
+      "icon": "☁️"
     }
   ]
 }

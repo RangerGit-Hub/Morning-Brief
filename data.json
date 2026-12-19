@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18 09:55",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19 09:52",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "早安！保持热爱，奔赴今天的美好。",
-    "language": "中文",
-    "words": 16
+    "text": "Good morning! Keep your heart open and your goals in sight.",
+    "language": "English",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+        "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
-        "published": "2026-12-18 09:45",
-        "summary": "中新网12月18日电 据工信部网站消息，12月18日，工业和信息化部、中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局、国家数据局九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+        "published": "2026-12-19 09:19",
+        "summary": "中新网12月19日电 据中央气象台网站消息，昨日，安徽、湖北、湖南、贵州、陕西等地出现中到大雪，局地暴雪；安徽、浙江、福建等地出现大雨，局地暴雨。预计19日，江淮、江南等地仍有雨雪冰冻天气，安徽、浙江部分地区有强降雪，全国大部气温持续偏低，",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
+        "title": "广西81条线路覆冰 电网维持三级应急响应抗冰保供电",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-18/10750778.shtml",
-        "published": "2026-12-18 09:12",
-        "summary": "中新网12月18日电 据中央气象台网站消息，昨天(17日)，全国大部地区雨雪强度不大，降雪主要出现在甘肃、宁夏、陕西、东北地区东部及长江中下游沿江一带，安徽南部、湖北东部、湖南南部、江西、广东北部等地出现大雨，局地暴雨。",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751456.shtml",
+        "published": "2026-12-19 08:48",
+        "summary": "中新网桂林12月19日电 (林艳华 陆冬琦 龙金迎)记者从南方电网广西电网公司获悉，截至12月18日16时，广西电网仍有81条10千伏及以上线路覆冰，累计完成融冰作业10条次。广西电网公司维持低温雨雪冰冻灾害三级应急响应，依托“立体观冰+科",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "两部门组织联合会商 调度部署新一轮大范围雨雪冰冻天气防范应对工作",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/17/ARTI9Wtx8Mbb1EYYN3rCUD0v261217.shtml",
-        "published": "2026-12-17 22:18",
-        "summary": "央视网消息： 据应急管理部网站消息，12月17日上午，国家防灾减灾救灾委员会办公室、应急管理部继续组织交通运输部、中国气象局、国家能源局等部门以及湖北、湖南、安徽等省份专题会商。综合研判新一轮大范围雨雪冰冻天气形势，调度部署防范应对工作。 ",
+        "title": "Why El Niño impacts will persist beyond the ocean warming peak",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-18 10:46",
+        "summary": "Why El Niño impacts will persist beyond the ocean warming peak",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "北京、上海考研规定考生须摘眼镜检查",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/17/ARTIE3gHl7bQfpYACbKAL4r4261217.shtml",
-        "published": "2026-12-17 14:38",
-        "summary": "2027年全国硕士研究生招生考试（初试）将于12月19日至20日进行。北京、上海两地教育考试院均规定，考生进入考场时须摘眼镜检查。 据北京教育考试院17日消息，进入考点后，考生须将手机、智能眼镜、智能手表（手环）等非考试用品存放在考点指定区",
+        "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
+        "published": "2026-12-19 09:14",
+        "summary": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "视频丨一个千亿级“冷”市场，来了",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UTTSUODNQ7",
-        "published": "2026-12-18 08:46",
-        "summary": "近年来，冰雪消费持续升温，冰雪装备制造也乘势而上。 2025年我国冰雪装备市场规模达846.6亿元，同比增长34.79%，2026年有望突破千亿元。 从“夏季赶单”到“全年满产” 浙江冰雪装备热销海内外 浙江是滑雪杖、雪盔、雪镜等冰雪运动装",
+        "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
+        "published": "2026-12-19 09:00",
+        "summary": "新华社北京12月19日电 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Wars, debt, inflation, the AI bubble. It could all come to a head in 2027",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/opinion/world-opinion/article/3378325/wars-debt-inflation-ai-bubble-it-could-all-come-head-2027",
-        "published": "2026-12-18 09:30",
-        "summary": "2027 is increasingly looking like the year in which the wars in Iran and Ukraine, the artificial intelligence (AI) bubbl",
+        "title": "Top Google researcher resigns with warning of ‘AI Chernobyl’",
+        "source": "RT",
+        "link": "https://rt-english.com/news/650334-google-researcher-ai-chernobyl/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-19 09:01",
+        "summary": "DeepMind researcher Neel Nanda has resigned, warning that the race to develop increasingly powerful AI systems could end",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-        "source": "Sky News",
-        "link": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
-        "published": "2026-12-18 03:42",
-        "summary": "Cyber attacks could temporarily cut off cities as artificial intelligence threats grow, Canadian Prime Minister Mark Car",
-        "ai": true
+        "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+        "published": "2026-12-19 08:16",
+        "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "Over 2,500 Russian servicemen use AI built on domestic platform — Defense Minister",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2237341",
-        "published": "2026-12-18 01:09",
-        "summary": "The technology makes it possible to speed up the creation and processing of official documents several times over, Andre",
-        "ai": true
+        "title": "US government to extend Trump tariff refunds to small importers",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+        "published": "2026-12-19 06:14",
+        "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+        "ai": false
       },
       {
         "rank": 4,
-        "title": "Nuclear weapons remain primary defense against aggression toward Russia — Belousov",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2237221",
-        "published": "2026-12-17 23:41",
-        "summary": "The defense minister highlighted that Russia places special emphasis on maintaining their high level of combat readiness",
+        "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+        "published": "2026-12-18 17:06",
+        "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the N",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "From AI chips to Xi-Trump rapport, the impact of the G20 summit in Miami",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378455/ai-chips-xi-trump-rapport-impact-g20-summit-miami",
-        "published": "2026-12-17 20:45",
-        "summary": "Catch up on the SCMP’s reporting on the 2026 G20 summit in Miami and its potential implications. If you would like to se",
-        "ai": true
+        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+        "published": "2026-12-19 09:17",
+        "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-",
+        "ai": false
       }
     ]
   },
@@ -107,42 +107,42 @@
     {
       "city": "南京",
       "current": 2,
-      "min": 2,
-      "max": 4,
-      "condition": "中雪",
-      "icon": "🌨️"
-    },
-    {
-      "city": "武汉",
-      "current": 2,
       "min": 1,
       "max": 3,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
-    },
-    {
-      "city": "南宁",
-      "current": 12,
-      "min": 10,
-      "max": 15,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "定西市安定区",
-      "current": -11,
-      "min": -16,
-      "max": -9,
       "condition": "小雪",
       "icon": "🌨️"
     },
     {
-      "city": "孝感市应城市",
-      "current": 2,
+      "city": "武汉",
+      "current": 0,
       "min": 0,
       "max": 2,
+      "condition": "中雪",
+      "icon": "🌨️"
+    },
+    {
+      "city": "南宁",
+      "current": 9,
+      "min": 8,
+      "max": 12,
+      "condition": "毛毛雨",
+      "icon": "🌦️"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -16,
+      "min": -19,
+      "max": -9,
       "condition": "阴",
       "icon": "☁️"
+    },
+    {
+      "city": "孝感市应城市",
+      "current": 0,
+      "min": -2,
+      "max": 5,
+      "condition": "中雪",
+      "icon": "🌨️"
     }
   ]
 }

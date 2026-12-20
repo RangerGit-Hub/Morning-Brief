@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19 09:52",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 09:39",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Good morning! Keep your heart open and your goals in sight.",
-    "language": "English",
-    "words": 11
+    "text": "Une nouvelle journée commence, riche de promesses et d’occasions.",
+    "language": "Français",
+    "words": 9
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
-        "published": "2026-12-19 09:19",
-        "summary": "中新网12月19日电 据中央气象台网站消息，昨日，安徽、湖北、湖南、贵州、陕西等地出现中到大雪，局地暴雪；安徽、浙江、福建等地出现大雨，局地暴雨。预计19日，江淮、江南等地仍有雨雪冰冻天气，安徽、浙江部分地区有强降雪，全国大部气温持续偏低，",
+        "title": "海南自贸港封关运作一周年观察",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/19/ARTITcMRBCtK58PZV72fCfTF261219.shtml",
+        "published": "2026-12-19 18:56",
+        "summary": "南海之滨，海阔天高。2026年12月18日，海南自由贸易港迎来全岛封关运作一周年的节点。 习近平总书记强调，建设海南自由贸易港的战略目标，就是要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。 封关一年来，海南自贸港运行平稳有序，",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "广西81条线路覆冰 电网维持三级应急响应抗冰保供电",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751456.shtml",
-        "published": "2026-12-19 08:48",
-        "summary": "中新网桂林12月19日电 (林艳华 陆冬琦 龙金迎)记者从南方电网广西电网公司获悉，截至12月18日16时，广西电网仍有81条10千伏及以上线路覆冰，累计完成融冰作业10条次。广西电网公司维持低温雨雪冰冻灾害三级应急响应，依托“立体观冰+科",
+        "title": "未来三天全国大部地区降水明显减弱 气温持续偏低注意保暖",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/20/ARTI8tkTuiiN3YqX8gCtr7Qw261220.shtml",
+        "published": "2026-12-20 09:10",
+        "summary": "央视网消息 ：据中央气象台消息，12月19日，安徽南部、湖北东部、湖南东北部、江西北部、浙江中北部、江苏西南部等地出现大到暴雪，安徽南部、浙江西北部局地大暴雪，安徽池州九华山局地特大暴雪；浙江、福建、广东、台湾部分地区出现大到暴雨，台湾北部",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Why El Niño impacts will persist beyond the ocean warming peak",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-18 10:46",
-        "summary": "Why El Niño impacts will persist beyond the ocean warming peak",
+        "title": "明年经济工作，为何把这两项战略摆在突出位置",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UUdcjv15U2",
+        "published": "2026-12-19 18:26",
+        "summary": "中央经济工作会议提出“把实施扩大内需战略和就业优先战略摆在突出位置”。把这两项战略摆在突出位置，不是物理叠加而是化学融合，是统筹宏观可及与微观可感、破解经济运行矛盾的重要举措。 这是破解有效需求不足矛盾，增强发展动力之举。 市场资源是我国的",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
-        "published": "2026-12-19 09:14",
-        "summary": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
+        "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34746144",
+        "published": "2026-12-20 09:30",
+        "summary": "12月19日，国务院食安办等四部门就有关企业宰销濒死病猪问题约谈哈尔滨市政府后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问责，完善监管机制，切实保障食品安全。",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
-        "published": "2026-12-19 09:00",
-        "summary": "新华社北京12月19日电 工业和信息化部、中央网信办、市场监管总局联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。",
+        "title": "上澎湃新闻@国务院，为政府工作报告提建议",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34743028",
+        "published": "2026-12-20 09:10",
+        "summary": "对政府工作，你怎么看？希望怎么干？期待一份怎样的2027年《政府工作报告》？ 即日起，中国政府网（www.gov.cn）联合澎湃新闻等多家网络平台开展“ @国务院 我为政府工作报告提建议 ”网民建言征集活动。从即日起，至2027年全国两会，",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Top Google researcher resigns with warning of ‘AI Chernobyl’",
-        "source": "RT",
-        "link": "https://rt-english.com/news/650334-google-researcher-ai-chernobyl/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-19 09:01",
-        "summary": "DeepMind researcher Neel Nanda has resigned, warning that the race to develop increasingly powerful AI systems could end",
+        "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+        "published": "2026-12-20 08:00",
+        "summary": "The text message to South Korea’s 112 emergency line reported suspected child abuse. The alleged offence? A mother who w",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-        "published": "2026-12-19 08:16",
-        "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking",
+        "title": "Trump ties future of US troops in South Korea to trade deficit",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+        "published": "2026-12-19 13:18",
+        "summary": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "US government to extend Trump tariff refunds to small importers",
+        "title": "Israel imposes sweeping movement restrictions across West Bank",
         "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-        "published": "2026-12-19 06:14",
-        "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+        "published": "2026-12-20 04:52",
+        "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-        "source": "NPR",
-        "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-        "published": "2026-12-18 17:06",
-        "summary": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the N",
+        "title": "Russia hits dry cargo ship delivering military cargo to Odessa — Defense Ministry",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2238333",
+        "published": "2026-12-20 00:29",
+        "summary": "During the sea transit, a sea vessel of the dry cargo type, which was delivering military cargo to the port of Odessa, w",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-        "published": "2026-12-19 09:17",
-        "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-",
-        "ai": false
+        "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
+        "published": "2026-12-19 21:49",
+        "summary": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial I",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 2,
-      "min": 1,
+      "current": 0,
+      "min": -3,
       "max": 3,
-      "condition": "小雪",
-      "icon": "🌨️"
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 0,
-      "min": 0,
-      "max": 2,
-      "condition": "中雪",
-      "icon": "🌨️"
+      "current": -1,
+      "min": -3,
+      "max": 5,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "南宁",
-      "current": 9,
-      "min": 8,
-      "max": 12,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
+      "current": 7,
+      "min": 4,
+      "max": 14,
+      "condition": "多云",
+      "icon": "⛅"
     },
     {
       "city": "定西市安定区",
-      "current": -16,
+      "current": -18,
       "min": -19,
-      "max": -9,
+      "max": -5,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
       "current": 0,
-      "min": -2,
-      "max": 5,
-      "condition": "中雪",
-      "icon": "🌨️"
+      "min": -5,
+      "max": 6,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     }
   ]
 }

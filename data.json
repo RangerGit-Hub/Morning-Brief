@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20 09:39",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21 09:47",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Une nouvelle journée commence, riche de promesses et d’occasions.",
-    "language": "Français",
-    "words": 9
+    "text": "清晨好！愿你拥有清醒、勇气与温柔。",
+    "language": "中文",
+    "words": 17
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "海南自贸港封关运作一周年观察",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/19/ARTITcMRBCtK58PZV72fCfTF261219.shtml",
-        "published": "2026-12-19 18:56",
-        "summary": "南海之滨，海阔天高。2026年12月18日，海南自由贸易港迎来全岛封关运作一周年的节点。 习近平总书记强调，建设海南自由贸易港的战略目标，就是要把海南自由贸易港打造成为引领我国新时代对外开放的重要门户。 封关一年来，海南自贸港运行平稳有序，",
+        "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+        "published": "2026-12-21 09:07",
+        "summary": "中新网12月21日电 据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国农业发展银行纪检监察组和贵州省遵义市监委对中国农业发展银行总行专家委员会原委员杜晓力严重违纪违法问",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "未来三天全国大部地区降水明显减弱 气温持续偏低注意保暖",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/20/ARTI8tkTuiiN3YqX8gCtr7Qw261220.shtml",
-        "published": "2026-12-20 09:10",
-        "summary": "央视网消息 ：据中央气象台消息，12月19日，安徽南部、湖北东部、湖南东北部、江西北部、浙江中北部、江苏西南部等地出现大到暴雪，安徽南部、浙江西北部局地大暴雪，安徽池州九华山局地特大暴雪；浙江、福建、广东、台湾部分地区出现大到暴雨，台湾北部",
+        "title": "中央气象台：全国大部地区气温继续偏低",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
+        "published": "2026-12-21 08:01",
+        "summary": "中新网12月21日电 据中央气象台网站21日消息，预计未来三天，我国大部地区气温偏低，23日起新一股冷空气影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。新疆北部有较强降雪，关注对交通出行、农牧业等影响。",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "明年经济工作，为何把这两项战略摆在突出位置",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UUdcjv15U2",
-        "published": "2026-12-19 18:26",
-        "summary": "中央经济工作会议提出“把实施扩大内需战略和就业优先战略摆在突出位置”。把这两项战略摆在突出位置，不是物理叠加而是化学融合，是统筹宏观可及与微观可感、破解经济运行矛盾的重要举措。 这是破解有效需求不足矛盾，增强发展动力之举。 市场资源是我国的",
+        "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-20/1st-Wi-Fi-equipped-C919-arrives-in-Macao-SAR-1T0uvHrGJ3i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-20 10:39",
+        "summary": "1st Wi-Fi equipped C919 arrives in Macao SAR",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "哈尔滨市政府被约谈后，黑龙江省召开会议：严惩违法犯罪行为，严肃追责问责",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34746144",
-        "published": "2026-12-20 09:30",
-        "summary": "12月19日，国务院食安办等四部门就有关企业宰销濒死病猪问题约谈哈尔滨市政府后，黑龙江省召开会议，要求省市协同，深入调查，严惩重处违法犯罪行为，严肃追责问责，完善监管机制，切实保障食品安全。",
+        "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
+        "published": "2026-12-21 09:02",
+        "summary": "中新网12月21日电 据中央气象台网站消息，监测显示，今7时较昨7时，南方大部地区气温下降，江苏南部、上海、安徽东南部、江西中部、福建等地降温4℃以上。今晨，最低气温0℃线位于华南北部。预计今天，新疆北部、甘肃南部、川西高原北部、湖北西部、",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "上澎湃新闻@国务院，为政府工作报告提建议",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34743028",
-        "published": "2026-12-20 09:10",
-        "summary": "对政府工作，你怎么看？希望怎么干？期待一份怎样的2027年《政府工作报告》？ 即日起，中国政府网（www.gov.cn）联合澎湃新闻等多家网络平台开展“ @国务院 我为政府工作报告提建议 ”网民建言征集活动。从即日起，至2027年全国两会，",
+        "title": "今晨全国多地气温创下半年新低 气温何时回升？",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+        "published": "2026-12-21 08:51",
+        "summary": "中央气象台12月21日6时发布低温蓝色预警：受冷空气影响，预计12月21日8时至22日8时，新疆北部、西北地区东部、东北地区东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
-        "published": "2026-12-20 08:00",
-        "summary": "The text message to South Korea’s 112 emergency line reported suspected child abuse. The alleged offence? A mother who w",
+        "title": "US Senate passes export-control bill amid Nvidia concerns",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+        "published": "2026-12-21 08:19",
+        "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senat",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Trump ties future of US troops in South Korea to trade deficit",
+        "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
         "source": "SCMP",
-        "link": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-        "published": "2026-12-19 13:18",
-        "summary": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and",
-        "ai": false
+        "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+        "published": "2026-12-21 01:31",
+        "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the bre",
+        "ai": true
       },
       {
         "rank": 3,
-        "title": "Israel imposes sweeping movement restrictions across West Bank",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-        "published": "2026-12-20 04:52",
-        "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+        "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
+        "published": "2026-12-20 22:00",
+        "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken ",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Russia hits dry cargo ship delivering military cargo to Odessa — Defense Ministry",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2238333",
-        "published": "2026-12-20 00:29",
-        "summary": "During the sea transit, a sea vessel of the dry cargo type, which was delivering military cargo to the port of Odessa, w",
+        "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+        "published": "2026-12-21 04:19",
+        "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Wang Yi calls for joint AI guard rails as China-led body holds first plenary session",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session",
-        "published": "2026-12-19 21:49",
-        "summary": "Chinese Foreign Minister Wang Yi called for joint efforts to avoid unrestrained AI development as the World Artificial I",
+        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+        "published": "2026-12-21 03:07",
+        "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuell",
         "ai": true
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": 0,
+      "current": 1,
       "min": -3,
-      "max": 3,
+      "max": 6,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": -1,
-      "min": -3,
-      "max": 5,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
-    },
-    {
-      "city": "南宁",
-      "current": 7,
-      "min": 4,
-      "max": 14,
-      "condition": "多云",
-      "icon": "⛅"
-    },
-    {
-      "city": "定西市安定区",
-      "current": -18,
-      "min": -19,
-      "max": -5,
+      "current": 2,
+      "min": -1,
+      "max": 7,
       "condition": "阴",
       "icon": "☁️"
     },
     {
-      "city": "孝感市应城市",
-      "current": 0,
-      "min": -5,
-      "max": 6,
+      "city": "南宁",
+      "current": 7,
+      "min": 3,
+      "max": 13,
       "condition": "大部晴朗",
       "icon": "🌤️"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -13,
+      "min": -15,
+      "max": -4,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
+      "city": "孝感市应城市",
+      "current": 2,
+      "min": -3,
+      "max": 8,
+      "condition": "阴",
+      "icon": "☁️"
     }
   ]
 }

@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21 09:47",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22 11:39",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "清晨好！愿你拥有清醒、勇气与温柔。",
-    "language": "中文",
-    "words": 17
+    "text": "A new sunrise, a new chance to do something wonderful.",
+    "language": "English",
+    "words": 10
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+        "title": "【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
-        "published": "2026-12-21 09:07",
-        "summary": "中新网12月21日电 据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国农业发展银行纪检监察组和贵州省遵义市监委对中国农业发展银行总行专家委员会原委员杜晓力严重违纪违法问",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752791.shtml",
+        "published": "2026-12-22 11:29",
+        "summary": "央视网消息(新闻联播)：连日来，天津、山西、海南、中央金融企业，结合各自实际，面向基层开展了形式多样的宣讲活动，推动党的二十届五中全会精神深入人心。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "中央气象台：全国大部地区气温继续偏低",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
-        "published": "2026-12-21 08:01",
-        "summary": "中新网12月21日电 据中央气象台网站21日消息，预计未来三天，我国大部地区气温偏低，23日起新一股冷空气影响我国，关注对能源供应、人体健康、农林牧业生产等的影响。新疆北部有较强降雪，关注对交通出行、农牧业等影响。",
+        "title": "宏观政策保持力度更重效能",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UWq5b5UpoA",
+        "published": "2026-12-22 10:05",
+        "summary": "宏观政策是护航经济持续平稳运行的重要手段。中央经济工作会议在部署明年经济工作时提出，“实施积极有为的宏观政策”，并就财政、货币、就业等政策进行了具体安排。总的来看，我国将提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。 体现连续性",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "1st Wi-Fi equipped C919 arrives in Macao SAR",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-20/1st-Wi-Fi-equipped-C919-arrives-in-Macao-SAR-1T0uvHrGJ3i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-20 10:39",
-        "summary": "1st Wi-Fi equipped C919 arrives in Macao SAR",
+        "title": "美国务院批准近135亿美元对沙特、加拿大和英国军售",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml",
+        "published": "2026-12-22 10:21",
+        "summary": "美国国务院21日发表多条声明说，决定批准向沙特阿拉伯、加拿大和英国出售包括弹道导弹预警和卫星通信系统、“黑鹰”直升机和垂直发射系统等在内的武器装备，总价值近135亿美元。 根据美国务院的声明，沙特申请采购的项目包括弹道导弹预警卫星、卫星地面",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
-        "published": "2026-12-21 09:02",
-        "summary": "中新网12月21日电 据中央气象台网站消息，监测显示，今7时较昨7时，南方大部地区气温下降，江苏南部、上海、安徽东南部、江西中部、福建等地降温4℃以上。今晨，最低气温0℃线位于华南北部。预计今天，新疆北部、甘肃南部、川西高原北部、湖北西部、",
+        "title": "【光明论坛】培育壮大新动能 推动经济转型发展",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UWqWrlF8rj",
+        "published": "2026-12-22 10:18",
+        "summary": "【光明论坛】 作者：魏琪嘉(国家信息中心经济预测部产业室主任、研究员) 近日，中央经济工作会议明确提出“推动经济转型发展”，强调要因地制宜发展新质生产力，加快建设现代化产业体系。推动科技创新和产业创新深度融合，畅通科技、产业、金融循环。培育",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "今晨全国多地气温创下半年新低 气温何时回升？",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
-        "published": "2026-12-21 08:51",
-        "summary": "中央气象台12月21日6时发布低温蓝色预警：受冷空气影响，预计12月21日8时至22日8时，新疆北部、西北地区东部、东北地区东部、西南地区北部和东部、江汉、江淮、江南、华南等地部分地区的日最低气温较历史同期偏低5℃以上。",
+        "title": "【光明时评】让内需成为经济发展的主动力",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/21/ARTIXM5MEBglTr0VoSxc7tYG261221.shtml",
+        "published": "2026-12-21 21:48",
+        "summary": "【光明时评】 作者：闫翠娟（天津科技大学教授） 近日，中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握好的几个重大问题之首，并指出“我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能”。习近平总书记高度重视扩大内需，深刻",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "US Senate passes export-control bill amid Nvidia concerns",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-        "published": "2026-12-21 08:19",
-        "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senat",
+        "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
+        "published": "2026-12-22 11:24",
+        "summary": "Revised document sets out rules for Claude when working with other AI systems.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-        "published": "2026-12-21 01:31",
-        "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the bre",
-        "ai": true
+        "title": "Eisenkot leaves for first meeting with President Trump",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+        "published": "2026-12-22 10:26",
+        "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says",
-        "published": "2026-12-20 22:00",
-        "summary": "An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken ",
-        "ai": false
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-22 06:46",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-        "published": "2026-12-21 04:19",
-        "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-        "ai": false
+        "title": "CIS leaders discuss prospects for expanding ties, including AI cooperation",
+        "source": "TASS",
+        "link": "https://tass.com/world/2239047",
+        "published": "2026-12-22 03:55",
+        "summary": "The summit participants also discussed cooperation in the areas of trade and logistics",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-        "published": "2026-12-21 03:07",
-        "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuell",
+        "title": "How do US-China AI tech paths differ and what does the future hold for humanity?",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3378903/how-do-us-china-ai-tech-paths-differ-and-what-does-future-hold-humanity",
+        "published": "2026-12-22 03:54",
+        "summary": "It seems like such a simple artificial intelligence (AI) dichotomy. The US, closed and expensive. And China open and che",
         "ai": true
       }
     ]
@@ -106,41 +106,41 @@
   "weather": [
     {
       "city": "南京",
-      "current": 1,
-      "min": -3,
-      "max": 6,
-      "condition": "阴",
-      "icon": "☁️"
+      "current": 6,
+      "min": -1,
+      "max": 9,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "武汉",
-      "current": 2,
-      "min": -1,
-      "max": 7,
+      "current": 6,
+      "min": 0,
+      "max": 9,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 7,
-      "min": 3,
-      "max": 13,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": 14,
+      "min": 7,
+      "max": 16,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -13,
+      "current": -7,
       "min": -15,
-      "max": -4,
+      "max": -2,
       "condition": "多云",
       "icon": "⛅"
     },
     {
       "city": "孝感市应城市",
-      "current": 2,
+      "current": 7,
       "min": -3,
-      "max": 8,
+      "max": 9,
       "condition": "阴",
       "icon": "☁️"
     }

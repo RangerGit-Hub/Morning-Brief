@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22 11:39",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 11:03",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "A new sunrise, a new chance to do something wonderful.",
-    "language": "English",
-    "words": 10
+    "text": "Bonjour ! Cultivez la joie et partagez un peu de lumière.",
+    "language": "Français",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效",
+        "title": "国台办：民进党当局妄图挑战一中格局 必遭失败",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-22/10752791.shtml",
-        "published": "2026-12-22 11:29",
-        "summary": "央视网消息(新闻联播)：连日来，天津、山西、海南、中央金融企业，结合各自实际，面向基层开展了形式多样的宣讲活动，推动党的二十届五中全会精神深入人心。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753351.shtml",
+        "published": "2026-12-23 10:59",
+        "summary": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，美国总统特朗普在接受采访时多次表示，“芯片是在台湾制造的，确切地说，芯片是在中国制造的。”引发舆论关注。民进党当局回应称，这是“错误言论”。请问对此有何评论？",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "宏观政策保持力度更重效能",
+        "title": "新旧动能转换的压力，为何也是中国经济前行的动力（读者点题·共同关注）",
         "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UWq5b5UpoA",
-        "published": "2026-12-22 10:05",
-        "summary": "宏观政策是护航经济持续平稳运行的重要手段。中央经济工作会议在部署明年经济工作时提出，“实施积极有为的宏观政策”，并就财政、货币、就业等政策进行了具体安排。总的来看，我国将提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。 体现连续性",
+        "link": "https://china.huanqiu.com/article/4UXf4FYth0J",
+        "published": "2026-12-23 09:52",
+        "summary": "有专家说，一些企业钱不好赚，一些求职者工作不好找，这是新旧动能转换带来的压力。压力之下，中国经济前行的动力是否充沛？ ——人民网网友 企业、居民的体感折射出中国经济面临的压力：内需不足，消费、投资潜力尚待释放；就业承压，人工智能冲击下部分岗",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "美国务院批准近135亿美元对沙特、加拿大和英国军售",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/22/ARTIK0xtI1HMzheclwUEk5G4261222.shtml",
-        "published": "2026-12-22 10:21",
-        "summary": "美国国务院21日发表多条声明说，决定批准向沙特阿拉伯、加拿大和英国出售包括弹道导弹预警和卫星通信系统、“黑鹰”直升机和垂直发射系统等在内的武器装备，总价值近135亿美元。 根据美国务院的声明，沙特申请采购的项目包括弹道导弹预警卫星、卫星地面",
+        "title": "智能体越能干，越需管得好",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml",
+        "published": "2026-12-23 10:48",
+        "summary": "随着人工智能(AI)从“聊天回答”走向“自主执行”，智能体正加速与网络空间、物理世界深度融合，成为重塑生活方式、驱动产业变革的新工具。国务院印发的《关于深入实施“人工智能+”行动的意见》明确提出，到2030年，我国人工智能全面赋能高质量发展",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "【光明论坛】培育壮大新动能 推动经济转型发展",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UWqWrlF8rj",
-        "published": "2026-12-22 10:18",
-        "summary": "【光明论坛】 作者：魏琪嘉(国家信息中心经济预测部产业室主任、研究员) 近日，中央经济工作会议明确提出“推动经济转型发展”，强调要因地制宜发展新质生产力，加快建设现代化产业体系。推动科技创新和产业创新深度融合，畅通科技、产业、金融循环。培育",
+        "title": "司法部：持续推进普法志愿服务规范化建设",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/22/ARTIYwaFf47looblQ8fpSXkS261222.shtml",
+        "published": "2026-12-22 22:38",
+        "summary": "新华社北京12月22日电（记者齐琪）记者12月22日从司法部获悉，为推动法治宣传教育更好服务经济社会高质量发展，司法部将持续推进普法志愿服务规范化建设，推动新时代法治宣传教育工作提质增效。 据介绍，目前全国有普法志愿者222万余名，是法治宣",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "【光明时评】让内需成为经济发展的主动力",
+        "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/21/ARTIXM5MEBglTr0VoSxc7tYG261221.shtml",
-        "published": "2026-12-21 21:48",
-        "summary": "【光明时评】 作者：闫翠娟（天津科技大学教授） 近日，中央经济工作会议将“培育和激发内需潜力”列为做好明年经济工作要把握好的几个重大问题之首，并指出“我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能”。习近平总书记高度重视扩大内需，深刻",
+        "link": "https://news.cctv.com/2026/12/22/ARTIElmJ0DImd3ARMCnP9Scj261222.shtml",
+        "published": "2026-12-22 22:37",
+        "summary": "日前，经中共中央批准，中央纪委对湖南省人大常委会党组书记、副主任吴桂英（曾任湖南省委常委、长沙市委书记），新疆维吾尔自治区党委副书记，自治区政府党组副书记、副主席张迎春（曾任湖南省委常委，省政府党组副书记、副省长），湖南省委常委，省政府党组",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse?traffic_source=rss",
-        "published": "2026-12-22 11:24",
-        "summary": "Revised document sets out rules for Claude when working with other AI systems.",
+        "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+        "published": "2026-12-23 08:48",
+        "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠A",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Eisenkot leaves for first meeting with President Trump",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-        "published": "2026-12-22 10:26",
-        "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+        "title": "Israel no longer needs US military aid – Trump",
+        "source": "RT",
+        "link": "https://rt-english.com/news/650473-trump-israel-no-more-arms-sales/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-23 09:06",
+        "summary": "US President Donald Trump has said Israel no longer expects military aid following talks with Israeli Prime Minister Gad",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22 06:46",
-        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+        "published": "2026-12-22 16:45",
+        "summary": "Intel ⁠has won major purchase commitments for its new artificial intelligence chips in China, three people familiar with",
         "ai": true
       },
       {
         "rank": 4,
-        "title": "CIS leaders discuss prospects for expanding ties, including AI cooperation",
-        "source": "TASS",
-        "link": "https://tass.com/world/2239047",
-        "published": "2026-12-22 03:55",
-        "summary": "The summit participants also discussed cooperation in the areas of trade and logistics",
-        "ai": true
+        "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+        "published": "2026-12-23 10:22",
+        "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump es",
+        "ai": false
       },
       {
         "rank": 5,
-        "title": "How do US-China AI tech paths differ and what does the future hold for humanity?",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3378903/how-do-us-china-ai-tech-paths-differ-and-what-does-future-hold-humanity",
-        "published": "2026-12-22 03:54",
-        "summary": "It seems like such a simple artificial intelligence (AI) dichotomy. The US, closed and expensive. And China open and che",
-        "ai": true
+        "title": "Lebanon: French president has vowed to support government",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+        "published": "2026-12-23 01:12",
+        "summary": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Is",
+        "ai": false
       }
     ]
   },
@@ -107,40 +107,40 @@
     {
       "city": "南京",
       "current": 6,
-      "min": -1,
-      "max": 9,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "min": 2,
+      "max": 8,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 6,
-      "min": 0,
-      "max": 9,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "南宁",
-      "current": 14,
-      "min": 7,
-      "max": 16,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "定西市安定区",
-      "current": -7,
-      "min": -15,
-      "max": -2,
+      "current": 8,
+      "min": 5,
+      "max": 10,
       "condition": "多云",
       "icon": "⛅"
     },
     {
+      "city": "南宁",
+      "current": 12,
+      "min": 11,
+      "max": 14,
+      "condition": "毛毛雨",
+      "icon": "🌧️"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -6,
+      "min": -15,
+      "max": -1,
+      "condition": "雾",
+      "icon": "🌫️"
+    },
+    {
       "city": "孝感市应城市",
-      "current": 7,
-      "min": -3,
-      "max": 9,
+      "current": 8,
+      "min": 3,
+      "max": 11,
       "condition": "阴",
       "icon": "☁️"
     }

@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24 10:59",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25 10:52",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "早安！愿每一步都有意义，每天有进步。",
-    "language": "中文",
-    "words": 18
+    "text": "Good morning! May today reward your patience and effort.",
+    "language": "English",
+    "words": 9
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "交通运输部印发部属单位中央财政资金直接投资项目管理办法",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754006.shtml",
-        "published": "2026-12-24 10:58",
-        "summary": "中新网12月24日电 据交通运输部网站消息，近日，交通运输部印发部属单位中央财政资金直接投资项目管理办法。",
+        "title": "新闻联播 2026/12/24",
+        "source": "央视网-新闻联播",
+        "link": "https://tv.cctv.com/lm/xwlb/day/20261224.shtml",
+        "published": "2026-12-24 19:00",
+        "summary": "《新闻联播》 20261224 19:00 ⏱00:30:01 [视频]【新思想引领新征程】富民产业托起乡村幸福生活 ⏱00:05:55 [视频]韩正会见沙特国王特使、国防大臣哈立德 ⏱00:00:57 [视频]中共中央办公厅 国务院办公厅",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "AI赋能基础教育的天津实践 | 新华智见",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753990.shtml",
-        "published": "2026-12-24 10:47",
-        "summary": "原标题：智能何以启迪智慧——AI赋能基础教育的天津实践",
+        "title": "内蒙古一储能项目坍塌致4死6伤 事故调查报告公布",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/25/ARTIduULm0OSueKNh6wC2sYd261225.shtml",
+        "published": "2026-12-25 06:04",
+        "summary": "近日，内蒙古自治区应急管理厅在官网发布《乌兰察布卓资县中铁建发展集团乌兰察布压缩空气储能有限公司“7·31”较大坍塌事故调查报告》（下称事故调查报告），对事故经过、直接原因和相关责任作出认定。事故调查报告显示，2026年7月31日3时25分",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "2026年11月金融市场运行情况",
-        "source": "人民银行",
-        "link": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122316001575299/index.html",
-        "published": "2026-12-23 18:00",
-        "summary": "一、货币市场运行情况 2026年11月，同业拆借日均成交3152.7亿元，同比减少15.3%；银行间市场债券回购日均成交7.2万亿元，同比减少4.0%。2026年11月末，同业拆借未到期余额1.0万亿元，银行间市场债券回购未到期余额10.5",
+        "title": "最高法印发《人民法院工作发展“十五五”规划（2026—2030年）》",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/25/ARTIx6QXjYuTfJhijMQnqYVi261225.shtml",
+        "published": "2026-12-25 10:13",
+        "summary": "央视网消息： 据“最高人民法院”微信公众号消息，为深入贯彻党的二十届四中全会、五中全会和中央全面依法治国工作会议精神，认真贯彻习近平总书记关于人民法院工作的重要指示精神，认真落实《中华人民共和国国民经济和社会发展第十五个五年规划纲要》《法治",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "国家消防救援局披露：太原“11·8”重大火灾暴露多业态管理乱象",
+        "title": "截至11月 今年我国制定法律8件，修改法律22件",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-24/10753998.shtml",
-        "published": "2026-12-24 10:36",
-        "summary": "记者今天(24日)从国家消防救援局举行的新闻发布会上获悉，正在调查的山西太原“11·8”豪生国际公寓重大火灾中，起火建筑产权人达470多人、几十家经营场所。这么多单位、场所随意装修改造，随意停用消防设施，楼梯间随意占用，闲置楼层无人管理。直",
+        "link": "https://www.chinanews.com.cn/fz/2026/12-25/10754611.shtml",
+        "published": "2026-12-25 10:43",
+        "summary": "全国人大常委会法制工作委员会昨天举行记者会介绍，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。会议将审议国有资产法草案、刑事诉讼法修正草案等草案议案，记者会同时介绍了今年我国编纂、制定以及修改法律的相关情况。",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+        "title": "石谋军同志任黑龙江省委副书记、省政府党组书记",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753991.shtml",
-        "published": "2026-12-24 10:35",
-        "summary": "中新社北京12月24日电 (记者 尹倩芸)中国商务部24日发布《2026年美国履行世贸组织规则义务情况报告》，表达对美国相关政策措施的严重关切。",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754595.shtml",
+        "published": "2026-12-25 10:25",
+        "summary": "日前，中共中央批准：石谋军同志任黑龙江省委委员、常委、副书记。黑龙江省委决定：石谋军同志任黑龙江省政府党组书记。",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
-        "published": "2026-12-24 08:30",
-        "summary": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a na",
+        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "published": "2026-12-25 08:33",
+        "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Do",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
-        "published": "2026-12-23 17:31",
-        "summary": "Chinese artificial intelligence (AI) developer MiniMax has partnered with four leading domestic chip design software com",
-        "ai": true
+        "title": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
+        "source": "TASS",
+        "link": "https://tass.com/world/2240949",
+        "published": "2026-12-25 09:17",
+        "summary": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvemen",
+        "ai": false
       },
       {
         "rank": 3,
-        "title": "Military repair units manufacture over 2,500 ground robotic vehicles in special op area",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2239879",
-        "published": "2026-12-23 18:23",
-        "summary": "Deputy Defense Minister Army General Alexander Sanchik noted that repair units in the special military operation zone ar",
+        "title": "Trump says weighing whether Cuba military action necessary",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+        "published": "2026-12-25 05:29",
+        "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operati",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Netanyahu was ready to ‘sacrifice’ soldiers to stay in power – Israeli defense chief",
-        "source": "RT",
-        "link": "https://rt-english.com/news/650520-israel-proseuction-netanyahu-iran-order/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-24 08:19",
-        "summary": "Israeli Defense Minister Avigdor Liberman has called for Benjamin Netanyahu to be prosecuted over an order to attack Ira",
-        "ai": false
+        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+        "source": "The Guardian",
+        "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+        "published": "2026-12-25 02:55",
+        "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO",
+        "ai": true
       },
       {
         "rank": 5,
-        "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
-        "published": "2026-12-24 05:47",
-        "summary": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, da",
+        "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+        "published": "2026-12-24 23:51",
+        "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complai",
         "ai": false
       }
     ]
@@ -106,40 +106,40 @@
   "weather": [
     {
       "city": "南京",
-      "current": 5,
-      "min": 2,
-      "max": 8,
+      "current": 6,
+      "min": -1,
+      "max": 7,
       "condition": "毛毛雨",
       "icon": "🌦️"
     },
     {
       "city": "武汉",
-      "current": 8,
-      "min": 6,
-      "max": 9,
+      "current": 7,
+      "min": 1,
+      "max": 8,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 14,
-      "min": 12,
-      "max": 18,
+      "current": 13,
+      "min": 10,
+      "max": 17,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -8,
-      "min": -14,
+      "current": -11,
+      "min": -17,
       "max": -6,
-      "condition": "阴",
-      "icon": "☁️"
+      "condition": "多云",
+      "icon": "⛅"
     },
     {
       "city": "孝感市应城市",
       "current": 8,
-      "min": 4,
+      "min": -1,
       "max": 8,
       "condition": "阴",
       "icon": "☁️"

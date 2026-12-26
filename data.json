@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25 10:52",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26 10:43",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Good morning! May today reward your patience and effort.",
-    "language": "English",
-    "words": 9
+    "text": "Que votre matin soit paisible et votre journée couronnée de succès.",
+    "language": "Français",
+    "words": 11
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "新闻联播 2026/12/24",
-        "source": "央视网-新闻联播",
-        "link": "https://tv.cctv.com/lm/xwlb/day/20261224.shtml",
-        "published": "2026-12-24 19:00",
-        "summary": "《新闻联播》 20261224 19:00 ⏱00:30:01 [视频]【新思想引领新征程】富民产业托起乡村幸福生活 ⏱00:05:55 [视频]韩正会见沙特国王特使、国防大臣哈立德 ⏱00:00:57 [视频]中共中央办公厅 国务院办公厅",
+        "title": "我国将试点实施“学位+急需高层次人才培养专项”",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/26/ARTIk8g4DO6c7d6JsdPRYjC9261225.shtml",
+        "published": "2026-12-26 03:39",
+        "summary": "新华社北京12月25日电（记者王鹏）记者25日从教育部获悉，国务院学位委员会近日印发《“学位+急需高层次人才培养专项”管理办法（试行）》，支持博士学位授予单位作为牵头单位，依托学位授予体系，联合行业领军企业、国家实验室、科研院所、新型研发机",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "内蒙古一储能项目坍塌致4死6伤 事故调查报告公布",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/25/ARTIduULm0OSueKNh6wC2sYd261225.shtml",
-        "published": "2026-12-25 06:04",
-        "summary": "近日，内蒙古自治区应急管理厅在官网发布《乌兰察布卓资县中铁建发展集团乌兰察布压缩空气储能有限公司“7·31”较大坍塌事故调查报告》（下称事故调查报告），对事故经过、直接原因和相关责任作出认定。事故调查报告显示，2026年7月31日3时25分",
+        "title": "一周“纪”事丨不断推进作风建设常态化长效化",
+        "source": "澎湃新闻-精选",
+        "link": "https://m.thepaper.cn/newsDetail_forward_34791273",
+        "published": "2026-12-26 10:01",
+        "summary": "中共中央政治局于12月24日至25日召开民主生活会，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，贯彻落实党的二十届五中全会精神，围绕巩固拓展树立和践行正确政绩观学习教育成果，持之以恒推进全面从严治党，坚持锤炼坚强党",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "最高法印发《人民法院工作发展“十五五”规划（2026—2030年）》",
+        "title": "在转型升级中“强筋壮骨”",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/25/ARTIx6QXjYuTfJhijMQnqYVi261225.shtml",
-        "published": "2026-12-25 10:13",
-        "summary": "央视网消息： 据“最高人民法院”微信公众号消息，为深入贯彻党的二十届四中全会、五中全会和中央全面依法治国工作会议精神，认真贯彻习近平总书记关于人民法院工作的重要指示精神，认真落实《中华人民共和国国民经济和社会发展第十五个五年规划纲要》《法治",
+        "link": "https://news.cctv.com/2026/12/25/ARTIqLp6XQaZZwTl07xqEsqn261225.shtml",
+        "published": "2026-12-25 21:51",
+        "summary": "【贯彻落实中央经济工作会议精神系列报道】 光明日报记者 刘坤 岁末年初，神州大地处处涌动着创新活力。 瞧，第二艘国产大型邮轮“爱达·花城号”在上海交付，我国自研第三代“雪豹”轮式车首次登陆南极；多款大模型性能实现新突破，新能源汽车、锂电池、",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "截至11月 今年我国制定法律8件，修改法律22件",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/fz/2026/12-25/10754611.shtml",
-        "published": "2026-12-25 10:43",
-        "summary": "全国人大常委会法制工作委员会昨天举行记者会介绍，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。会议将审议国有资产法草案、刑事诉讼法修正草案等草案议案，记者会同时介绍了今年我国编纂、制定以及修改法律的相关情况。",
+        "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
+        "source": "人民银行",
+        "link": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
+        "published": "2026-12-25 18:10",
+        "summary": "中国人民银行货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。 会议认为，今年以来宏观政策更加积极有为，货币政策保持适度宽松，为经济稳定增长、高质量发展创造适宜的货币金融环境。短端利率调控机制进一步完善，贷款利率定价基",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "石谋军同志任黑龙江省委副书记、省政府党组书记",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754595.shtml",
-        "published": "2026-12-25 10:25",
-        "summary": "日前，中共中央批准：石谋军同志任黑龙江省委委员、常委、副书记。黑龙江省委决定：石谋军同志任黑龙江省政府党组书记。",
+        "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "source": "环球网-国内",
+        "link": "https://china.huanqiu.com/article/4UaAEinFDeU",
+        "published": "2026-12-26 10:15",
+        "summary": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-        "published": "2026-12-25 08:33",
-        "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Do",
+        "title": "China warns US AI chip curbs will spark global ‘chaos’",
+        "source": "RT",
+        "link": "https://rt-english.com/news/650591-china-warns-us-chip-chaos/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-26 08:59",
+        "summary": "China has warned of global supply chain chaos if US President Donald Trump signs legislation restricting advanced AI chi",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Trump says US to decide in coming weeks whether military action in Cuba necessary",
-        "source": "TASS",
-        "link": "https://tass.com/world/2240949",
-        "published": "2026-12-25 09:17",
-        "summary": "The US president responded \"I don’t know\" when asked whether Cuban leadership could change due to US military involvemen",
+        "title": "Pro-unification parties agree to form Northern Cyprus government",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+        "published": "2026-12-26 07:50",
+        "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Trump says weighing whether Cuba military action necessary",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-        "published": "2026-12-25 05:29",
-        "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operati",
+        "title": "Putin thanks Russian government, parliament for work to draft 2027-2029 budget",
+        "source": "TASS",
+        "link": "https://tass.com/politics/2241425",
+        "published": "2026-12-26 06:45",
+        "summary": "The Russian president noted that the drafting \"involved working across all tracks, and with all ministries and agencies\"",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-        "published": "2026-12-25 02:55",
-        "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO",
+        "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+        "published": "2026-12-26 06:13",
+        "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
         "ai": true
       },
       {
         "rank": 5,
-        "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-        "published": "2026-12-24 23:51",
-        "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complai",
+        "title": "EAEU’s free trade market with other countries may reach 2.2 bln people",
+        "source": "TASS",
+        "link": "https://tass.com/economy/2241361",
+        "published": "2026-12-26 01:37",
+        "summary": "According to Russian Deputy Prime Minister Alexey Overchuk, the free trade agreements signed to date \"make it possible t",
         "ai": false
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": 6,
-      "min": -1,
-      "max": 7,
-      "condition": "毛毛雨",
-      "icon": "🌦️"
-    },
-    {
-      "city": "武汉",
-      "current": 7,
-      "min": 1,
-      "max": 8,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "南宁",
-      "current": 13,
-      "min": 10,
-      "max": 17,
-      "condition": "阴",
-      "icon": "☁️"
-    },
-    {
-      "city": "定西市安定区",
-      "current": -11,
-      "min": -17,
-      "max": -6,
+      "current": -1,
+      "min": -3,
+      "max": 2,
       "condition": "多云",
       "icon": "⛅"
     },
     {
-      "city": "孝感市应城市",
-      "current": 8,
+      "city": "武汉",
+      "current": 2,
       "min": -1,
-      "max": 8,
-      "condition": "阴",
-      "icon": "☁️"
+      "max": 5,
+      "condition": "晴",
+      "icon": "☀️"
+    },
+    {
+      "city": "南宁",
+      "current": 11,
+      "min": 6,
+      "max": 14,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -14,
+      "min": -19,
+      "max": -5,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
+    },
+    {
+      "city": "孝感市应城市",
+      "current": 2,
+      "min": -3,
+      "max": 6,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     }
   ]
 }

@@ -1,104 +1,104 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26 10:43",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 10:12",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Que votre matin soit paisible et votre journée couronnée de succès.",
-    "language": "Français",
-    "words": 11
+    "text": "天亮了，愿你带着希望迎接新一天。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "我国将试点实施“学位+急需高层次人才培养专项”",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/26/ARTIk8g4DO6c7d6JsdPRYjC9261225.shtml",
-        "published": "2026-12-26 03:39",
-        "summary": "新华社北京12月25日电（记者王鹏）记者25日从教育部获悉，国务院学位委员会近日印发《“学位+急需高层次人才培养专项”管理办法（试行）》，支持博士学位授予单位作为牵头单位，依托学位授予体系，联合行业领军企业、国家实验室、科研院所、新型研发机",
+        "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+        "published": "2026-12-27 09:23",
+        "summary": "中新网12月27日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游等的影响；27日，西藏、青海、内蒙古和",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "一周“纪”事丨不断推进作风建设常态化长效化",
-        "source": "澎湃新闻-精选",
-        "link": "https://m.thepaper.cn/newsDetail_forward_34791273",
-        "published": "2026-12-26 10:01",
-        "summary": "中共中央政治局于12月24日至25日召开民主生活会，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，贯彻落实党的二十届五中全会精神，围绕巩固拓展树立和践行正确政绩观学习教育成果，持之以恒推进全面从严治党，坚持锤炼坚强党",
+        "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+        "published": "2026-12-27 09:04",
+        "summary": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "在转型升级中“强筋壮骨”",
+        "title": "我国日均词元调用量超1200万亿",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/25/ARTIqLp6XQaZZwTl07xqEsqn261225.shtml",
-        "published": "2026-12-25 21:51",
-        "summary": "【贯彻落实中央经济工作会议精神系列报道】 光明日报记者 刘坤 岁末年初，神州大地处处涌动着创新活力。 瞧，第二艘国产大型邮轮“爱达·花城号”在上海交付，我国自研第三代“雪豹”轮式车首次登陆南极；多款大模型性能实现新突破，新能源汽车、锂电池、",
+        "link": "https://news.cctv.com/2026/12/27/ARTIQeTTW4xxH5yOB8HYLjt7261226.shtml",
+        "published": "2026-12-27 03:09",
+        "summary": "记者从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。 2027年全国数据工作会议日前在北京举行。国家数据局局长刘烈宏在会上",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
-        "source": "人民银行",
-        "link": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
-        "published": "2026-12-25 18:10",
-        "summary": "中国人民银行货币政策委员会2026年第四季度（总第115次）例会于12月19日召开。 会议认为，今年以来宏观政策更加积极有为，货币政策保持适度宽松，为经济稳定增长、高质量发展创造适宜的货币金融环境。短端利率调控机制进一步完善，贷款利率定价基",
+        "title": "年产6万片晶圆 星钥光子8英寸硅光量产线通线",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/26/ARTInb0vdSr3jUCCF2GGilG5261226.shtml",
+        "published": "2026-12-26 21:11",
+        "summary": "今天（12月26日），太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州通线，填补了国内高端硅光集成制造量产缺口，有望突破传统电互连的带宽瓶颈，支撑更大规模、更低功耗的算力调度，为光子产业实现自主可控提供关键支撑。一期规划年产能",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "title": "下大气力解决群众“家门口”的污水直排、水体黑臭问题！多部门联合印发行动计划",
         "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UaAEinFDeU",
-        "published": "2026-12-26 10:15",
-        "summary": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科",
+        "link": "https://china.huanqiu.com/article/4UaXJkVCMak",
+        "published": "2026-12-26 21:01",
+        "summary": "近日，生态环境部、住房城乡建设部、水利部、农业农村部联合印发 《县城黑臭水体治理攻坚行动计划》 ，并会签国家发展改革委、财政部，指导各地从“查、治、管”三个方面， 依法推进县城黑臭水体治理攻坚，到2030年实现县城黑臭水体基本消除。 按照2",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "China warns US AI chip curbs will spark global ‘chaos’",
-        "source": "RT",
-        "link": "https://rt-english.com/news/650591-china-warns-us-chip-chaos/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-26 08:59",
-        "summary": "China has warned of global supply chain chaos if US President Donald Trump signs legislation restricting advanced AI chi",
+        "title": "Can the US block China’s access to AI chips?",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+        "published": "2026-12-27 03:04",
+        "summary": "Trump says he will sign a bill tightening export controls.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Pro-unification parties agree to form Northern Cyprus government",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-        "published": "2026-12-26 07:50",
-        "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+        "title": "Russian military satellite delivered into target orbit - Defense Ministry",
+        "source": "TASS",
+        "link": "https://tass.com/defense/2241501",
+        "published": "2026-12-26 19:24",
+        "summary": "he ministry reported earlier that a combat team of the Aerospace Forces’ Space Troops had successfully launched a Soyuz-",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Putin thanks Russian government, parliament for work to draft 2027-2029 budget",
+        "title": "Israeli army strikes high-profile Hezbollah military official",
         "source": "TASS",
-        "link": "https://tass.com/politics/2241425",
-        "published": "2026-12-26 06:45",
-        "summary": "The Russian president noted that the drafting \"involved working across all tracks, and with all ministries and agencies\"",
+        "link": "https://tass.com/world/2241541",
+        "published": "2026-12-27 04:31",
+        "summary": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Leban",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+        "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
         "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-        "published": "2026-12-26 06:13",
-        "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-        "ai": true
+        "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+        "published": "2026-12-27 00:39",
+        "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+        "ai": false
       },
       {
         "rank": 5,
-        "title": "EAEU’s free trade market with other countries may reach 2.2 bln people",
-        "source": "TASS",
-        "link": "https://tass.com/economy/2241361",
-        "published": "2026-12-26 01:37",
-        "summary": "According to Russian Deputy Prime Minister Alexey Overchuk, the free trade agreements signed to date \"make it possible t",
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27 08:38",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "ai": false
       }
     ]
@@ -106,43 +106,43 @@
   "weather": [
     {
       "city": "南京",
-      "current": -1,
+      "current": 1,
       "min": -3,
-      "max": 2,
-      "condition": "多云",
-      "icon": "⛅"
+      "max": 6,
+      "condition": "晴",
+      "icon": "☀️"
     },
     {
       "city": "武汉",
       "current": 2,
       "min": -1,
-      "max": 5,
-      "condition": "晴",
-      "icon": "☀️"
+      "max": 9,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "南宁",
-      "current": 11,
-      "min": 6,
-      "max": 14,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 9,
+      "min": 5,
+      "max": 15,
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "定西市安定区",
-      "current": -14,
+      "current": -15,
       "min": -19,
-      "max": -5,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "max": -1,
+      "condition": "雾",
+      "icon": "🌫️"
     },
     {
       "city": "孝感市应城市",
-      "current": 2,
+      "current": 3,
       "min": -3,
-      "max": 6,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "max": 9,
+      "condition": "晴",
+      "icon": "☀️"
     }
   ]
 }

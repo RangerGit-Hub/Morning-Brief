@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27 10:12",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28 10:38",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "天亮了，愿你带着希望迎接新一天。",
-    "language": "中文",
-    "words": 16
+    "text": "Step into the day with confidence, kindness, and quiet joy.",
+    "language": "English",
+    "words": 10
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
-        "published": "2026-12-27 09:23",
-        "summary": "中新网12月27日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆西部山区、山东半岛等地降雪较强。预计未来三天，新疆西部、西藏西部和南部等地部分地区将有较强降雪，关注对交通、农牧业、生产生活、旅游等的影响；27日，西藏、青海、内蒙古和",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
+        "published": "2026-12-28 10:11",
+        "summary": "中新网北京12月28日电 (记者 谢雁冰 周昕)银行业监督管理法修订草案28日提请十四届全国人大常委会会议三次审议。修订草案三审稿完善运用人工智能技术开展银行业监督管理的规定。",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+        "title": "我国拟修法保障高素质专业化教师队伍建设",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
-        "published": "2026-12-27 09:04",
-        "summary": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
+        "link": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
+        "published": "2026-12-28 10:16",
+        "summary": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根基具有重要意义。",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "我国日均词元调用量超1200万亿",
+        "title": "云南安全生产巡查“回头看” 多项重大事故隐患久拖不改",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/27/ARTIQeTTW4xxH5yOB8HYLjt7261226.shtml",
-        "published": "2026-12-27 03:09",
-        "summary": "记者从国家数据局获悉，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。 2027年全国数据工作会议日前在北京举行。国家数据局局长刘烈宏在会上",
+        "link": "https://news.cctv.com/2026/12/28/ARTINIM2snuZFL5eZFT40f2g261227.shtml",
+        "published": "2026-12-28 03:40",
+        "summary": "11月19日至28日，中央安全生产考核巡查组对云南省开展2026年度省级党委和政府安全生产考核巡查，聚焦重点行业领域，深入一线明察暗访 ，严查重大事故隐患，剖析问题根源症结，推动隐患整改落实。 距上次暗访检查50余天，一住宅建设项目重大事故",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "年产6万片晶圆 星钥光子8英寸硅光量产线通线",
+        "title": "管理更规范 小区添活力",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/26/ARTInb0vdSr3jUCCF2GGilG5261226.shtml",
-        "published": "2026-12-26 21:11",
-        "summary": "今天（12月26日），太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州通线，填补了国内高端硅光集成制造量产缺口，有望突破传统电互连的带宽瓶颈，支撑更大规模、更低功耗的算力调度，为光子产业实现自主可控提供关键支撑。一期规划年产能",
+        "link": "https://news.cctv.com/2026/12/27/ARTI6yIkyEfjAa1cStp0jMSh261227.shtml",
+        "published": "2026-12-27 20:49",
+        "summary": "物业服务连着万家灯火，是基层社会治理的重要一环。“十五五”规划纲要提出，实施房屋品质提升工程和物业服务质量提升行动。 小区公共收益怎样管好用好？老旧小区改造怎么提升物业服务效能？物业企业信用评价体系如何构建？近日，记者在河北、浙江、辽宁进行",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "下大气力解决群众“家门口”的污水直排、水体黑臭问题！多部门联合印发行动计划",
-        "source": "环球网-国内",
-        "link": "https://china.huanqiu.com/article/4UaXJkVCMak",
-        "published": "2026-12-26 21:01",
-        "summary": "近日，生态环境部、住房城乡建设部、水利部、农业农村部联合印发 《县城黑臭水体治理攻坚行动计划》 ，并会签国家发展改革委、财政部，指导各地从“查、治、管”三个方面， 依法推进县城黑臭水体治理攻坚，到2030年实现县城黑臭水体基本消除。 按照2",
+        "title": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755787.shtml",
+        "published": "2026-12-28 10:10",
+        "summary": "中新网12月28日电 据海关总署网站消息，为落实党中央、国务院部署，海关总署聚焦便利要素流动、服务科技创新、助力科技创新和产业创新深度融合、提升监管服务保障能力等方面精准发力，推出15项具体举措，持续深化京津冀海关协同合作，支持北京(京津冀",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Can the US block China’s access to AI chips?",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-        "published": "2026-12-27 03:04",
-        "summary": "Trump says he will sign a bill tightening export controls.",
+        "title": "Choi murder trial, scams and a space first: who and what shaped Hong Kong in 2026",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
+        "published": "2026-12-28 10:00",
+        "summary": "Resignations at the top, blockbuster trials, AI-era scams – and even animals – defined Hong Kong’s news cycle in 2026. S",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Russian military satellite delivered into target orbit - Defense Ministry",
-        "source": "TASS",
-        "link": "https://tass.com/defense/2241501",
-        "published": "2026-12-26 19:24",
-        "summary": "he ministry reported earlier that a combat team of the Aerospace Forces’ Space Troops had successfully launched a Soyuz-",
+        "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+        "published": "2026-12-28 08:53",
+        "summary": "Japan’s education ⁠minister, Yoshihiro Seki, resigned on Monday to become the second minister to leave Prime Minister ‌S",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Israeli army strikes high-profile Hezbollah military official",
-        "source": "TASS",
-        "link": "https://tass.com/world/2241541",
-        "published": "2026-12-27 04:31",
-        "summary": "The Israel Defense Forces struck a senior terrorist in the military wing of Hezbollah's terror organization in the Leban",
-        "ai": false
+        "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+        "published": "2026-12-28 06:38",
+        "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law withou",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-        "published": "2026-12-27 00:39",
-        "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+        "title": "Belgian defense minister wants US warplanes stripped for parts to help Ukraine",
+        "source": "RT",
+        "link": "https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+        "published": "2026-12-28 05:14",
+        "summary": "Belgian Defense Minister Theo Francken has called for stripping retired US warplanes for parts to help Kiev Read Full Ar",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-        "source": "BBC News",
-        "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27 08:38",
-        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-        "ai": false
+        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+        "source": "The Guardian AI",
+        "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+        "published": "2026-12-28 08:39",
+        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Do",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 1,
-      "min": -3,
-      "max": 6,
+      "current": 5,
+      "min": -1,
+      "max": 11,
       "condition": "晴",
       "icon": "☀️"
     },
     {
       "city": "武汉",
-      "current": 2,
-      "min": -1,
-      "max": 9,
+      "current": 6,
+      "min": 0,
+      "max": 11,
       "condition": "大部晴朗",
       "icon": "🌤️"
     },
     {
       "city": "南宁",
-      "current": 9,
+      "current": 12,
       "min": 5,
-      "max": 15,
+      "max": 17,
       "condition": "大部晴朗",
       "icon": "🌤️"
     },
     {
       "city": "定西市安定区",
-      "current": -15,
-      "min": -19,
+      "current": -9,
+      "min": -14,
       "max": -1,
       "condition": "雾",
       "icon": "🌫️"
     },
     {
       "city": "孝感市应城市",
-      "current": 3,
-      "min": -3,
-      "max": 9,
-      "condition": "晴",
-      "icon": "☀️"
+      "current": 7,
+      "min": -1,
+      "max": 12,
+      "condition": "多云",
+      "icon": "⛅"
     }
   ]
 }

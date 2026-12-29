@@ -1,148 +1,148 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28 10:38",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29 12:32",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Step into the day with confidence, kindness, and quiet joy.",
-    "language": "English",
-    "words": 10
+    "text": "Bonjour ! Aujourd’hui est une belle occasion de progresser.",
+    "language": "Français",
+    "words": 9
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "银行业监督管理法修订草案三审 完善运用人工智能技术开展监管的规定",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755799.shtml",
-        "published": "2026-12-28 10:11",
-        "summary": "中新网北京12月28日电 (记者 谢雁冰 周昕)银行业监督管理法修订草案28日提请十四届全国人大常委会会议三次审议。修订草案三审稿完善运用人工智能技术开展银行业监督管理的规定。",
+        "title": "【8点见】陕西吴堡县通报“34岁中学教师坠楼身亡”",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/29/ARTI360W78uTExGYeqb88SkG261229.shtml",
+        "published": "2026-12-29 08:00",
+        "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·国家统计局：经最终核实，2025年我国GDP现价总量为1400573亿元。 ·特朗普称台湾是中国的一部分，外交部回应：世界上只有一个中国，台湾是中国的一部分，一个",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "我国拟修法保障高素质专业化教师队伍建设",
+        "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
-        "published": "2026-12-28 10:16",
-        "summary": "12月28日，教师法修订草案提请十四届全国人大常委会第二十六次会议初次审议。修改教师法有助于以法治力量推动培养造就高素质专业化教师队伍，对推进教育公平与质量提升、筑牢教育强国建设根基具有重要意义。",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+        "published": "2026-12-29 12:11",
+        "summary": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "云南安全生产巡查“回头看” 多项重大事故隐患久拖不改",
+        "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/28/ARTINIM2snuZFL5eZFT40f2g261227.shtml",
-        "published": "2026-12-28 03:40",
-        "summary": "11月19日至28日，中央安全生产考核巡查组对云南省开展2026年度省级党委和政府安全生产考核巡查，聚焦重点行业领域，深入一线明察暗访 ，严查重大事故隐患，剖析问题根源症结，推动隐患整改落实。 距上次暗访检查50余天，一住宅建设项目重大事故",
+        "link": "https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml",
+        "published": "2026-12-29 07:16",
+        "summary": "当地时间12月28日， 央视记者 获悉，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。 28日早些时候，美国总统特朗普称对古巴无人机和导弹项目实施“有限打击”。古巴外长罗德里格斯随后宣布，古巴与美国",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "管理更规范 小区添活力",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/27/ARTI6yIkyEfjAa1cStp0jMSh261227.shtml",
-        "published": "2026-12-27 20:49",
-        "summary": "物业服务连着万家灯火，是基层社会治理的重要一环。“十五五”规划纲要提出，实施房屋品质提升工程和物业服务质量提升行动。 小区公共收益怎样管好用好？老旧小区改造怎么提升物业服务效能？物业企业信用评价体系如何构建？近日，记者在河北、浙江、辽宁进行",
+        "title": "今年贸促会共审批出国展览计划1781项",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756498.shtml",
+        "published": "2026-12-29 12:21",
+        "summary": "记者从今天中国贸促会月度发布会上了解到，2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项，同比增长7.8%，计划展出面积97.8万平方米，覆盖69个国家。截至11月底，实际执行1262项，其中，赴欧洲、南美、非洲等地区",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "海关总署推出支持北京（京津冀）国际科技创新中心建设15条举措",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/gn/2026/12-28/10755787.shtml",
-        "published": "2026-12-28 10:10",
-        "summary": "中新网12月28日电 据海关总署网站消息，为落实党中央、国务院部署，海关总署聚焦便利要素流动、服务科技创新、助力科技创新和产业创新深度融合、提升监管服务保障能力等方面精准发力，推出15项具体举措，持续深化京津冀海关协同合作，支持北京(京津冀",
+        "title": "China Media Group unveils new AI-powered media technologies",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2026-12-28/China-Media-Group-unveils-new-AI-powered-media-technologies-1Tfcnpr3jIk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-28 18:36",
+        "summary": "China Media Group unveils new AI-powered media technologies",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Choi murder trial, scams and a space first: who and what shaped Hong Kong in 2026",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/society/article/3379443/choi-murder-trial-scams-and-space-first-who-and-what-shaped-hong-kong-2026",
-        "published": "2026-12-28 10:00",
-        "summary": "Resignations at the top, blockbuster trials, AI-era scams – and even animals – defined Hong Kong’s news cycle in 2026. S",
+        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+        "published": "2026-12-29 11:57",
+        "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Japan’s education minister quits in second cabinet exit under Takaichi",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
-        "published": "2026-12-28 08:53",
-        "summary": "Japan’s education ⁠minister, Yoshihiro Seki, resigned on Monday to become the second minister to leave Prime Minister ‌S",
+        "title": "Strike on Havana first step, new aggression possible — expert",
+        "source": "TASS",
+        "link": "https://tass.com/world/2242535",
+        "published": "2026-12-29 07:51",
+        "summary": "Jennifer Kavanagh, a senior fellow and director of military analysis at Defense Priorities, said that the US President D",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "Trump says he will not sign bill tightening AI chip export restrictions",
-        "source": "France 24",
-        "link": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-        "published": "2026-12-28 06:38",
-        "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law withou",
-        "ai": true
+        "title": "Cuba vows defiance after U.S. military strikes",
+        "source": "NPR",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+        "published": "2026-12-29 05:59",
+        "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's ",
+        "ai": false
       },
       {
         "rank": 4,
-        "title": "Belgian defense minister wants US warplanes stripped for parts to help Ukraine",
-        "source": "RT",
-        "link": "https://rt-english.com/news/650634-belgium-ukrainian-f16-salvage/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-        "published": "2026-12-28 05:14",
-        "summary": "Belgian Defense Minister Theo Francken has called for stripping retired US warplanes for parts to help Kiev Read Full Ar",
+        "title": "US lawmakers to seek Trump’s impeachment and cuts to military spending, activist says",
+        "source": "TASS",
+        "link": "https://tass.com/world/2242521",
+        "published": "2026-12-29 05:58",
+        "summary": "Bruce Gagnon, coordinator of the Global Network Against Weapons & Nuclear Power in Space, added that, at the same time, ",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-        "published": "2026-12-28 08:39",
-        "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Do",
-        "ai": true
+        "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+        "published": "2026-12-29 02:41",
+        "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 5,
-      "min": -1,
+      "current": 10,
+      "min": 0,
       "max": 11,
-      "condition": "晴",
-      "icon": "☀️"
+      "condition": "多云",
+      "icon": "⛅"
     },
     {
       "city": "武汉",
-      "current": 6,
-      "min": 0,
-      "max": 11,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": 11,
+      "min": 3,
+      "max": 13,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 12,
-      "min": 5,
-      "max": 17,
+      "current": 18,
+      "min": 6,
+      "max": 19,
+      "condition": "多云",
+      "icon": "⛅"
+    },
+    {
+      "city": "定西市安定区",
+      "current": -2,
+      "min": -14,
+      "max": -1,
       "condition": "大部晴朗",
       "icon": "🌤️"
     },
     {
-      "city": "定西市安定区",
-      "current": -9,
-      "min": -14,
-      "max": -1,
-      "condition": "雾",
-      "icon": "🌫️"
-    },
-    {
       "city": "孝感市应城市",
-      "current": 7,
-      "min": -1,
-      "max": 12,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 11,
+      "min": 2,
+      "max": 13,
+      "condition": "阴",
+      "icon": "☁️"
     }
   ]
 }

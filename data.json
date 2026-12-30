@@ -1,146 +1,146 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29 12:32",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 11:13",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Aujourd’hui est une belle occasion de progresser.",
-    "language": "Français",
-    "words": 9
+    "text": "早安！愿你心有暖阳，脚步坚定。",
+    "language": "中文",
+    "words": 15
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "【8点见】陕西吴堡县通报“34岁中学教师坠楼身亡”",
-        "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/29/ARTI360W78uTExGYeqb88SkG261229.shtml",
-        "published": "2026-12-29 08:00",
-        "summary": "央视网消息： 每天8点，央视网为您梳理24小时内发生在咱们身边的大小事儿。 ·国家统计局：经最终核实，2025年我国GDP现价总量为1400573亿元。 ·特朗普称台湾是中国的一部分，外交部回应：世界上只有一个中国，台湾是中国的一部分，一个",
+        "title": "国台办回应特朗普表态称台湾属中国",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757106.shtml",
+        "published": "2026-12-30 11:08",
+        "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，近日，美国总统特朗普表示，不会签署针对中国的“芯片出口管制法案”，指责相关立法破坏了美中之间“有史以来最好的关系”，并表示台湾“无论你喜不喜欢，都被所有人视为中国的",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
-        "published": "2026-12-29 12:11",
-        "summary": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中",
+        "title": "这一年，那些令人感动的“重逢”（美丽中国·年终特别报道）",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2026/12/29/ARTIllTLya7z5seQufjGJdfy261229.shtml",
+        "published": "2026-12-29 21:36",
+        "summary": "图片均为AI（人工智能）修饰生成水彩画 2026年，生态领域一些久别重逢的故事，格外打动人心。 这一年，内蒙古毛乌素沙地，治沙模范殷玉珍与美国友人赛考斯阔别26年重逢，携手“又种下了一棵友谊树”；这一年，山东东营垦利区居民郭盼曾在黄河滩区的",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "应中俄要求 联合国安理会将召开涉古巴问题紧急会议",
+        "title": "国家主席习近平将发表二〇二七年新年贺词",
         "source": "央视网-新闻",
-        "link": "https://news.cctv.com/2026/12/29/ARTIQbaM5IiS5xom6iCCc3Fn261229.shtml",
-        "published": "2026-12-29 07:16",
-        "summary": "当地时间12月28日， 央视记者 获悉，应中国和俄罗斯要求，联合国安理会将于29日上午召开紧急会议，讨论美国对古巴使用武力问题。 28日早些时候，美国总统特朗普称对古巴无人机和导弹项目实施“有限打击”。古巴外长罗德里格斯随后宣布，古巴与美国",
+        "link": "https://news.cctv.com/2026/12/30/ARTIzd2sAdldR6AY3EFrRwdD261230.shtml",
+        "published": "2026-12-30 10:06",
+        "summary": "新华社北京12月30日电 国家主席习近平将于31日晚7时通过中央广播电视总台和互联网，发表二〇二七年新年贺词。中央广播电视总台所属中央电视台综合频道、新闻频道、中文国际频道、4K频道，中国国际电视台各外语频道，中央人民广播电台，中国国际广播",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "今年贸促会共审批出国展览计划1781项",
+        "title": "国台办警告日本停止在台海煽风点火",
         "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756498.shtml",
-        "published": "2026-12-29 12:21",
-        "summary": "记者从今天中国贸促会月度发布会上了解到，2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项，同比增长7.8%，计划展出面积97.8万平方米，覆盖69个国家。截至11月底，实际执行1262项，其中，赴欧洲、南美、非洲等地区",
+        "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757105.shtml",
+        "published": "2026-12-30 11:07",
+        "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，近日，日本政府宣布将于明年1月下旬在冲绳县部分地区及先岛群岛举行大规模居民撤离演练，有日媒报道称此次演练是以“台湾有事”为前提，模拟冲绳部分地区即将遭受武力攻击迫使",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "China Media Group unveils new AI-powered media technologies",
+        "title": "BizFocus Ep. 149: AI becomes a village doctor's new assistant",
         "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-28/China-Media-Group-unveils-new-AI-powered-media-technologies-1Tfcnpr3jIk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-28 18:36",
-        "summary": "China Media Group unveils new AI-powered media technologies",
+        "link": "https://news.cgtn.com/news/2026-12-29/BizFocus-Ep-149-AI-becomes-a-village-doctor-s-new-assistant-1Th4UbLFmeY/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2026-12-29 20:58",
+        "summary": "BizFocus Ep. 149: AI becomes a village doctor's new assistant",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-        "published": "2026-12-29 11:57",
-        "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "source": "BBC News",
+        "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-30 11:05",
+        "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Strike on Havana first step, new aggression possible — expert",
-        "source": "TASS",
-        "link": "https://tass.com/world/2242535",
-        "published": "2026-12-29 07:51",
-        "summary": "Jennifer Kavanagh, a senior fellow and director of military analysis at Defense Priorities, said that the US President D",
-        "ai": false
+        "title": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it",
+        "published": "2026-12-30 06:00",
+        "summary": "When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their publi",
+        "ai": true
       },
       {
         "rank": 3,
-        "title": "Cuba vows defiance after U.S. military strikes",
-        "source": "NPR",
-        "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-        "published": "2026-12-29 05:59",
-        "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's ",
-        "ai": false
+        "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+        "published": "2026-12-29 19:30",
+        "summary": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supe",
+        "ai": true
       },
       {
         "rank": 4,
-        "title": "US lawmakers to seek Trump’s impeachment and cuts to military spending, activist says",
+        "title": "Ukraine’s military ramped up strikes on Russian regions before Christmas truce — diplomat",
         "source": "TASS",
-        "link": "https://tass.com/world/2242521",
-        "published": "2026-12-29 05:58",
-        "summary": "Bruce Gagnon, coordinator of the Global Network Against Weapons & Nuclear Power in Space, added that, at the same time, ",
+        "link": "https://tass.com/politics/2242949",
+        "published": "2026-12-29 22:32",
+        "summary": "According to the data of the Russian Defense Ministry, over the ceasefire period, the Ukrainian military carried out 244",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
-        "published": "2026-12-29 02:41",
-        "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
-        "ai": false
+        "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+        "published": "2026-12-29 20:30",
+        "summary": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threateni",
+        "ai": true
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": 10,
-      "min": 0,
-      "max": 11,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 7,
+      "min": 2,
+      "max": 9,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 11,
-      "min": 3,
-      "max": 13,
+      "current": 10,
+      "min": 7,
+      "max": 14,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 18,
-      "min": 6,
-      "max": 19,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 16,
+      "min": 11,
+      "max": 24,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "定西市安定区",
-      "current": -2,
-      "min": -14,
-      "max": -1,
-      "condition": "大部晴朗",
-      "icon": "🌤️"
+      "current": -6,
+      "min": -11,
+      "max": -3,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "孝感市应城市",
-      "current": 11,
-      "min": 2,
-      "max": 13,
+      "current": 10,
+      "min": 6,
+      "max": 14,
       "condition": "阴",
       "icon": "☁️"
     }

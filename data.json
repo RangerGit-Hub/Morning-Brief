@@ -1,148 +1,148 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01 11:29",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 11:03",
   "timezone": "Asia/Shanghai（北京时间）",
   "greeting": {
-    "text": "Bonjour ! Que cette journée vous apporte calme, énergie et sourires.",
-    "language": "Français",
-    "words": 11
+    "text": "早安！新的一天，愿好事如约而至。",
+    "language": "中文",
+    "words": 16
   },
   "news": {
     "domestic": [
       {
         "rank": 1,
-        "title": "寒潮继续影响我国南方地区和黑龙江等地 元旦期间全国大部降水稀少",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/sh/2027/01-01/10758305.shtml",
-        "published": "2027-01-01 09:47",
-        "summary": "中新网1月1日电 据中央气象台网站消息，预计今天内蒙古中部、华北北部及东部海区、南海北部仍将有大风天气，注意防范大风危害，中东部地区关注低温对能源供应、人体健康等影响。青藏高原东部、西南地区关注今明两天雨雪天气对交通运输、旅游出行的不利影响",
+        "title": "青海海南州兴海县4.2级地震 暂未接到人员伤亡报告",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2027/01/02/ARTITJdGDEYUozKYCaP7q9jG270102.shtml",
+        "published": "2027-01-02 09:12",
+        "summary": "央视网消息 ：中国地震台网正式测定，1月2日5时47分， 青海省海南藏族自治州兴海县发生4.2级地震，震源深度10公里 ，震中位于北纬35.35度、东经99.51度。 记者从兴海县减灾委员会获悉，地震发生后，当地应急、交通、通信、电力、住建",
         "ai": false
       },
       {
         "rank": 2,
-        "title": "外籍创业者逐梦海南自贸港",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
-        "published": "2027-01-01 10:39",
-        "summary": "随着海南自由贸易港建设不断推进，制度型开放红利持续释放，国际化营商环境不断优化，这片热带岛屿成为吸引全球创业者的热土。来自不同国家的人扎根于此，书写属于自己的逐梦故事。",
+        "title": "聚焦群众急难愁盼，扎实办好民生实事（稳中求进，做好2027年经济工作）",
+        "source": "央视网-新闻",
+        "link": "https://news.cctv.com/2027/01/02/ARTIxEk3FNSUC5htpvhKJ1jO270102.shtml",
+        "published": "2027-01-02 07:36",
+        "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。”习近平总书记在二〇二七年新年贺词中强调。 切实办好惠民实事，不断增进民生福祉。 习近平",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "China's open-source AI models make major strides in 2026",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-31/China-s-open-source-AI-models-make-major-strides-in-2026-1Tkst2xSLEQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-31 23:11",
-        "summary": "China's open-source AI models make major strides in 2026",
+        "title": "宋涛致台湾同胞新年寄语：乘势而上 阔步向前",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml",
+        "published": "2027-01-02 10:37",
+        "summary": "中共中央台办、国务院台办主任宋涛在2027年第1期《台湾工作通讯》杂志发表题为《乘势而上 阔步向前》的新年寄语，向广大台湾同胞致以新年祝福和诚挚问候。",
         "ai": false
       },
       {
         "rank": 4,
-        "title": "Don't Trust Your Eyes | The Tiny Crew",
-        "source": "CGTN",
-        "link": "https://news.cgtn.com/news/2026-12-31/Don-t-Trust-Your-Eyes-The-Tiny-Crew-1TjZOcalnd6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-        "published": "2026-12-31 21:04",
-        "summary": "In Hangzhou, China, a city known for sparking a myriad of ideas, AI is speeding things up. Eight months. A 36-episode an",
+        "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
+        "source": "中国新闻网",
+        "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
+        "published": "2027-01-02 10:52",
+        "summary": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "习近平主席新年贺词里的数字",
-        "source": "中国新闻网",
-        "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml",
-        "published": "2027-01-01 11:12",
-        "summary": "告别2026，迎接2027。12月31日，国家主席习近平发表二〇二七年新年贺词。贺词里提到一个重要数字：国内生产总值预计约148万亿元。",
+        "title": "China's 2026 AI didn't just go bigger – but better synced to the grid",
+        "source": "CGTN",
+        "link": "https://news.cgtn.com/news/2027-01-01/China-s-2026-AI-didn-t-just-go-bigger-but-better-synced-to-the-grid-1TlOKeq5wOI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+        "published": "2027-01-01 18:56",
+        "summary": "Ulanqab, in north China's Inner Mongolia Autonomous Region, is the setting for a major data-center hub. It's one piece o",
         "ai": false
       }
     ],
     "international": [
       {
         "rank": 1,
-        "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
-        "source": "The Guardian AI",
-        "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
-        "published": "2027-01-01 11:00",
-        "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a b",
+        "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+        "source": "SCMP",
+        "link": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+        "published": "2027-01-02 10:00",
+        "summary": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors",
         "ai": true
       },
       {
         "rank": 2,
-        "title": "Putin allows sending Central Bank envoys to diplomatic, trade missions abroad",
+        "title": "Eisenkot says goal of operation against Iran to undermine its nuclear, military potential",
         "source": "TASS",
-        "link": "https://tass.com/economy/2243963",
-        "published": "2027-01-01 00:33",
-        "summary": "Central Bank representatives will also be able to work as part of Russian trade missions without being included in their",
+        "link": "https://tass.com/world/2244203",
+        "published": "2027-01-02 09:31",
+        "summary": "According to the Israeli prime minister, he has spoken several times with US President Donald Trump. The US has decided ",
         "ai": false
       },
       {
         "rank": 3,
-        "title": "AI, 6G and chips: Hong Kong institutions pitch plans for university town sites",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/news/hong-kong/education/article/3379934/least-9-institutions-bid-university-town-sites-hong-kongs-northern-metropolis",
-        "published": "2026-12-31 16:07",
-        "summary": "Research into 6G networks, AI-powered manufacturing and future semiconductor modelling feature among proposals from 10 h",
-        "ai": true
+        "title": "Trump escalates trade war with Canada over vehicle tariffs",
+        "source": "France 24",
+        "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+        "published": "2027-01-01 23:07",
+        "summary": "The US and Canada are ringing in the New Year with a fresh escalation in their ongoing trade war. President Donald Trump",
+        "ai": false
       },
       {
         "rank": 4,
-        "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-        "source": "The Guardian",
-        "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-        "published": "2026-12-31 21:05",
-        "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during pol",
+        "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+        "source": "Sky News",
+        "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
+        "published": "2027-01-01 15:28",
+        "summary": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White H",
         "ai": false
       },
       {
         "rank": 5,
-        "title": "China issues second urgent alert in 3 days over AI hackers draining corporate accounts",
-        "source": "SCMP",
-        "link": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts",
-        "published": "2026-12-31 19:30",
-        "summary": "China’s technology and industry regulator has warned that hackers are using artificial intelligence tools to drain corpo",
-        "ai": true
+        "title": "Israel not to expand geography of operations against Iran — foreign minister",
+        "source": "TASS",
+        "link": "https://tass.com/world/2244223",
+        "published": "2027-01-02 10:30",
+        "summary": "According to Yair Lapid, the operation was launched to prevent Iran from acquiring nuclear and non-conventional weapons",
+        "ai": false
       }
     ]
   },
   "weather": [
     {
       "city": "南京",
-      "current": -1,
-      "min": -3,
-      "max": 1,
+      "current": 4,
+      "min": -2,
+      "max": 6,
       "condition": "阴",
       "icon": "☁️"
     },
     {
       "city": "武汉",
-      "current": 4,
+      "current": 6,
       "min": 1,
-      "max": 6,
-      "condition": "多云",
-      "icon": "⛅"
+      "max": 9,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "南宁",
-      "current": 15,
-      "min": 10,
-      "max": 18,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 13,
+      "min": 12,
+      "max": 14,
+      "condition": "阴",
+      "icon": "☁️"
     },
     {
       "city": "定西市安定区",
       "current": -10,
       "min": -14,
       "max": -4,
-      "condition": "阴",
-      "icon": "☁️"
+      "condition": "大部晴朗",
+      "icon": "🌤️"
     },
     {
       "city": "孝感市应城市",
-      "current": 4,
-      "min": -1,
-      "max": 6,
-      "condition": "多云",
-      "icon": "⛅"
+      "current": 7,
+      "min": 0,
+      "max": 10,
+      "condition": "阴",
+      "icon": "☁️"
     }
   ]
 }
